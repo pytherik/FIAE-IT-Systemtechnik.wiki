@@ -22,7 +22,7 @@
   - gliedert große UML-Modelle in Pakete. Damit wird eine Strukturierung des Systems erreicht.
 - ### Profildiagramm
   - Anpassung des UML-Metamodells an unterschiedliche Plattformen.
-- ### Use-Case-Diagramm
+- ### [Use-Case-Diagramm](https://mi-learning.mi.hs-offenburg.de/SWE/UML/useCase/fakten/index.html)
   - repräsentiert die Benutzersicht auf das System. Dabei beschreiben Anwendungsfälle (Use Cases)  
     das Zusammenwirken von Aktoren (Menschen, andere Systeme) mit dem System.
 - ### Zustandsautomat
@@ -44,3 +44,11 @@
 - ### Kommunikationsdiagramm
   - stellt den Informationsaustausch auf mittlerem Abstraktionsniveau dar.  
     Dabei steht der Überblick im Vordergrund.
+
+## Use-Case Diagramm (Anwendungsfall-Diagramm)
+> Zeigt das externe Verhalten eines Systems aus Sicht des Nutzers  
+> Die Use-Case-Analyse ist ein wichtiger Teil der Anforderungsanalyse mit dem Ziel  
+> eine Beschreibung des gewünschten Systemverhaltens zu erhalten.  
+> Dabei erfolgt die Einigung mit dem Auftraggeber auf einen präzisen Leistungsumfang.
+
+[Quelle HS Offenburg](https://mi-learning.mi.hs-offenburg.de/SWE/UML/useCase/fakten/index.html)
