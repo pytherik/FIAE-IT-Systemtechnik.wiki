@@ -32,8 +32,104 @@ wie beispielsweise ein Softwareupdate.
 
 
 ## Datensicherungsverfahren
-![Datensicherungsverfahren](https://user-images.githubusercontent.com/62411607/227710920-89b1bb08-47e9-48d8-8fb4-551e2c426f77.png)
+![db-sicherungsverf](https://user-images.githubusercontent.com/62411607/227711923-308c8e29-269a-448b-8063-1f97b5d9883f.png)
 ## 3-2-1 Backup Regel
-- ### 3 Kopien
-- ### 2 verschiedene Datenträgertypen
+- ### 3 Dreifache Ausführung: Original + zwei Kopien
+- ### 2 verschiedene Medientypen z.B. Festplatte + Cloud
 - ### 1 externe Kopie "außer Haus"
+
+## Vollständige Datensicherung
+> Sichert alle Daten und Objekte. Wird selten angewendet.
+
+### Vorteile 
+- Sichert die gesamte Datenbank 
+- Einfache Wiederherstellung 
+
+### Nachteile: 
+- langsam und zeitaufwändig 
+- benötigt viel Speicherplatz 
+- häufige Aktualisierung nötig 
+
+## Differenzielle Datensicherung  
+> Sicherung nur von den Änderungen seit der letzten vollständigen Datensicherung  
+
+### Vorteile gegenüber vollst. Datensicherung
+- schneller
+- weniger Speicherplatz nötig 
+- einfache Wiederherstellung 
+### Nachteile ggü. Inkrementeller Sicherung
+- kann bei häufigen Änderungen mehr Speicherplatz benötigen 
+- Wiederherstellung ist langsamer 
+
+## Inkrementelle Datensicherung
+
+> Sicherung nur von den Änderungen seit der letzten Datensicherung (vollständig oder differenziell)
+
+### Vorteile
+- Schnell und effizient 
+- weniger Speicherplatz als vollst. o. diff. Sicherung 
+- einfache Wiederherstellung 
+
+### Nachteile
+- längere Wiederherstellungszeit als vollst. Sicherung 
+- kann bei häufigen Änderungen mehr Speicherplatz benötigen als diff. Sicherung 
+
+## Point-in-Time-Recovery (PITR)
+> Stellt eine Datenbank auf einen bestimmten Zeitpunkt in der Vergangenheit wieder her  
+> um z.B. eine Beschädigung der Datenbank zu korrigieren. 
+
+### Vorteile
+- kann die DB auf einen bestimmten Zeitpunkt in der Vergangenheit wiederherstellen 
+- kann bei einem DB-Crash oder -Fehler nützlich sein 
+
+### Nachteile
+- den gewünschten Zeitpunkt zu finden kann zeitaufwändig sein
+- ggf. zusätzlicher Speicherplatz- und Verarbeitungsressourcen nötig
+
+## Transaktionsprotokollierung
+> Zeichnet alle Änderungen an der Datenbank auf. Ermöglicht so eine Wiederherstellung auf einen früheren Zustand. 
+
+### Vorteile
+- zeichnet alle Änderungen an der Datenbank auf 
+- erleichtert Fehler- und Problemidentifikation  
+- nützlich bei DB-Wiederherstellung 
+
+### Nachteile
+
+- Protokolldateien benötigen Speicherplatz
+- kann zusätzliche Verarbeitungsressourcen benötigen 
+
+## Cloud-Backup
+
+> Praktische Option, da die Sicherung von überall aus erreichbar ist.  
+> Es werden keine zusätzlichen physischen Speichermedien benötigt. 
+
+### Vorteile
+- einfacher Zugriff von überall 
+- keine physischen Speichermedien 
+- Skalierbar und anpassungsfähig 
+
+### Nachteile
+- kann teuer sein 
+- Abhängigkeit von einer externen Dienstleistung 
+- Datenschutz- und Sicherheitsbedenken 
+
+## Festplatten- oder Band-Backup
+
+> Traditionelle Methode.  
+> Hier werden Sicherungskopien auf Festplatten oder Bändern erstellt und an einem sicheren Ort aufbewahrt. 
+
+### Vorteile
+
+- Offline-Sicherung 
+- kostengünstig 
+
+### Nachteile
+- physischer Speicherplatz nötig 
+- anfällig für Diebstahl, Beschädigung oder Verlust 
+- lange Wiederherstellungszeit, wenn das Backup an einem anderen Standort gelagert wird. 
+
+## Diese Faktoren sind zu beachten
+- ### Größe der Datenbank
+- ### Verfügbarkeit von Speicherplatz
+- ### Wiederherstellungszeit 
