@@ -1,9 +1,84 @@
 # Mysql / MariaDB
 
-- ## SQL (Structured Query Language)
+## SQL - Structured Query Language
+> SQL ist ein Sprachstandard nach ANSI/ISO aus den 80er Jahren, den die  
+> meisten Datenbanken verwenden. Es gibt Verschiedene 'Dialekte' von denen keiner  
+> voll kompatibel zu SQL ist. Deswegen müssen beim Umzug von Daten in eine  
+> Datenbank eines anderen Anbieters Anpassungen in der Syntax erfolgen.
+### Dialekte
+- standard SQL
+- PostgreSQL
+- Microsoft SQL Server
+- Mysql
+- Oracle
+[weitere Infos zu SQL-Dialekten](https://learnsql.com/blog/what-sql-dialect-to-learn/)
+
+Die jeweiligen Befehle aller Dialekte können in fünf Kategorien eingeordnet werden:
   - ### DDL (Data Definition Language)
   - ### DQL (Data Query Language)
   - ### DML (Data Manipulation Language)
   - ### DCL (Data Control Language)
   - ### TCL (Transaction Control Language)
 
+## Data Definition Language (DDL)
+
+DDL Befehle werden zur Erstellung eines Datenbank-Schemas benötigt. Mit ihnen können 
+DBs erstellt, modifiziert und gelöscht werden. Die Anwendung dieser Kommandos obliegt
+üblicherweise einem Administrator und nicht einem normalen Benutzer.
+### DDL Kommandos
+- CREATE
+- DROP
+- ALTER
+- TRUNCATE
+- COMMENT
+- RENAME/CHANGE
+
+## Data Query Language (DQL)
+
+DQL ist eine Komponente der SQL-Anweisung, die es ermöglicht, Daten aus der Datenbank  
+abzurufen und ihnen eine Ordnung zu geben.  
+Sie beinhaltet die SELECT-Anweisung. Mit diesem Befehl können Daten aus der Datenbank abgerufen werden,  
+um Operationen mit ihnen durchzuführen. Wenn ein SELECT auf eine Tabelle oder mehrere Tabellen  
+angewendet wird, wird das Ergebnis in eine weitere temporäre Tabelle kompiliert, die vom Programm,  
+d.h. einem Front-End, angezeigt oder empfangen wird. 
+
+## DQL Kommando
+- SELECT
+
+## Data Manipulation Language (DML)
+
+Zu ihr gehören die meisten SQL-Anweisungen. Es sind SQL-Befehle, die sich mit der Manipulation von Daten  
+in der DB befassen.  Sie ist die Komponente der SQL-Anweisung, die den Zugriff auf Daten und die DB steuert.  
+Grundsätzlich sind DCL-Anweisungen mit DML-Anweisungen gruppiert.
+
+## DML Kommandos
+- INSERT
+- UPDATE
+- DELETE
+- LOCK
+
+## Data Control Language (DCL)
+
+Enthält Befehle wie GRANT und REVOKE, die sich hauptsächlich mit den Rechten, Berechtigungen  
+und anderen Kontrollen des Datenbanksystems befassen.
+
+## DCL Kommandos
+- GRANT
+- REVOKE
+
+## Transaction Control Language (TCL)
+
+Transaktionen fassen eine Reihe von Aufgaben zu einer einzigen Ausführungseinheit zusammen.  
+Jede Transaktion beginnt mit einer bestimmten Aufgabe und endet, wenn alle Aufgaben der Gruppe  
+erfolgreich abgeschlossen sind. Wenn eine der Aufgaben fehlschlägt, schlägt die Transaktion fehl.  
+Daher hat eine Transaktion nur zwei Ergebnisse: Erfolg oder Misserfolg.  
+Um die Ausführung einer Transaktion zu steuern werden folgende Kommandos verwendet:  
+
+## TCL Kommandos
+- BEGIN
+- COMMIT
+- ROLLBACK
+- SAVEPOINT
+- SET TRANSACTION
+
+[mehr zu DDL, DQL, DML usw geeksforgeeks](https://www.geeksforgeeks.org/sql-ddl-dql-dml-dcl-tcl-commands/)
