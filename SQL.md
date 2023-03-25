@@ -1,6 +1,4 @@
-# Mysql / MariaDB
-
-## SQL - Structured Query Language
+# SQL - Structured Query Language
 > SQL ist ein Sprachstandard nach ANSI/ISO aus den 80er Jahren, den die  
 > meisten Datenbanken verwenden. Es gibt Verschiedene 'Dialekte' von denen keiner  
 > voll kompatibel zu SQL ist. Deswegen müssen beim Umzug von Daten in eine  
