@@ -82,4 +82,15 @@ Um die Ausführung einer Transaktion zu steuern werden folgende Kommandos verwen
 - SAVEPOINT
 - SET TRANSACTION
 
+## Kommandos auf einen Blick
+
+|DDL            |DQL           |DML           |DCL           |TCL            |
+|---------------|--------------|--------------|--------------|---------------|
+|CREATE         |SELECT        |INSERT        |GRANT         |BEGIN          |
+|DROP           |              |UPDATE        |REVOKE        |COMMIT         |
+|ALTER          |              |DELETE        |              |ROLLBACK       |
+|TRUNCATE       |              |LOCK          |              |SAVEPOINT      |
+|COMMENT        |              |              |              |SET TRANSACTION|
+|RENAME/CHANGE  |              |              |              |               |
+
 [mehr zu DDL, DQL, DML usw geeksforgeeks](https://www.geeksforgeeks.org/sql-ddl-dql-dml-dcl-tcl-commands/)
