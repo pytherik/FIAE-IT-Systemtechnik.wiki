@@ -15,9 +15,9 @@ Event Driven Process Chain
 
 ### Grundelemente
 
-- Ereignisse: Eintreten eines betriebswirtschaftlichen Zustandes, der eine Aktivität auslöst.
-- Funktionen: Aktivität, auf ein Ereignis folgt eine Funktion
-- Konnektoren: Verknüpfung durch 3 logische Operatoren (UND, ODER, exklusives ODER)
+- **Ereignisse** Eintreten eines betriebswirtschaftlichen Zustandes, der eine Aktivität auslöst.
+- **Funktionen:** Aktivität, auf ein Ereignis folgt eine Funktion
+- **Konnektoren:** Verknüpfung durch 3 logische Operatoren (UND, ODER, exklusives ODER)
 
 Konnektoren, Ereignisse und Funktionen in verschiedenen Reihenfolgen hintereinander angeordnet  
 ergeben eine Prozesskette. 
