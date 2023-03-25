@@ -28,3 +28,8 @@ anfragen entsteht eine Warteschlange, die nacheinander abgearbeitet wird.
 Sicherstellen, dass die Daten dauerhaft auf geeigneten Datenträgern gespeichert werden.  
 Die Daten dürfen nur durch Datenbanktransaktionen verändert werden, **nicht durch äußere Einflüsse**  
 wie beispielsweise ein Softwareupdate.
+
+
+
+## Datensicherungsverfahren
+![Screenshot_20230325_110702](https://user-images.githubusercontent.com/62411607/227710846-95b80af2-58a7-454f-b783-ef25a7e846df.png)
