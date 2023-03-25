@@ -7,7 +7,3 @@
   - ### DCL (Data Control Language)
   - ### TCL (Transaction Control Language)
 
-- ## Datensicherheit
-  - ## ACID - Prinzip
-  - ## Datensicherungsverfahren
-  - ## TOM (Technische und organisatorische Maßnahmen)
