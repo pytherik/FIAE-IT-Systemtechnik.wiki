@@ -32,6 +32,7 @@ wie beispielsweise ein Softwareupdate.
 
 
 ## Datensicherungsverfahren
+[OneNote Datensicherheit](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FPC-Grundlagen.one%7C7fc1da20-e02d-455a-b21f-1f057481be22%2FDatensicherung%20%28Backup%5C%29%7C53c084f3-93aa-4831-b746-39f5e4adbbff%2F%29&wdorigin=NavigationUrl)
 ![db-sicherungsverf](https://user-images.githubusercontent.com/62411607/227711923-308c8e29-269a-448b-8063-1f97b5d9883f.png)
 ## 3-2-1 Backup Regel
 - ### 3 Dreifache Ausführung: Original + zwei Kopien
@@ -135,3 +136,4 @@ wie beispielsweise ein Softwareupdate.
 - ### Wiederherstellungszeit 
 
 # TOM - technische und organisatorische Massnahmen
+
