@@ -5,8 +5,8 @@
 
 
 ## Das ACID Prinzip
-[MariaDB ACID](https://mariadb.com/de/resources/blog/acid-compliance-what-it-means-and-why-you-should-care/)  
-[One Note Link](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FGrundlagen%20Datenbanken%2FTagesinhalte.one%7C85776586-2b9c-47f6-af05-f33b98c3bd27%2FACID-Prinzip%20f%C3%BCr%20Transaktionen%7Cc89fc85a-b682-40de-8b1e-b157f0d6e62e%2F%29&wdorigin=NavigationUrl)
+- [Link MariaDB ACID](https://mariadb.com/de/resources/blog/acid-compliance-what-it-means-and-why-you-should-care/)  
+- [Link OneNote (Micha)](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FGrundlagen%20Datenbanken%2FTagesinhalte.one%7C85776586-2b9c-47f6-af05-f33b98c3bd27%2FACID-Prinzip%20f%C3%BCr%20Transaktionen%7Cc89fc85a-b682-40de-8b1e-b157f0d6e62e%2F%29&wdorigin=NavigationUrl)
 
 Das ACID Prinzip beinhaltet grundlegende Regeln zum **effizienten und effektiven** Umgang mit  
 **Datenbanktransaktionen** um **Konsistenz und Zuverlässigkeit** zu gewährleisten.
@@ -32,7 +32,7 @@ wie beispielsweise ein Softwareupdate.
 
 
 ## Datensicherungsverfahren
-### [Georgius Datensicherung OneNote](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FPC-Grundlagen.one%7C7fc1da20-e02d-455a-b21f-1f057481be22%2FDatensicherung%20%28Backup%5C%29%7C53c084f3-93aa-4831-b746-39f5e4adbbff%2F%29&wdorigin=NavigationUrl)
+- [Link Datensicherung OneNote (Georgius)](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FPC-Grundlagen.one%7C7fc1da20-e02d-455a-b21f-1f057481be22%2FDatensicherung%20%28Backup%5C%29%7C53c084f3-93aa-4831-b746-39f5e4adbbff%2F%29&wdorigin=NavigationUrl)
 ![db-sicherungsverf](https://user-images.githubusercontent.com/62411607/227711923-308c8e29-269a-448b-8063-1f97b5d9883f.png)
 ## 3-2-1 Backup Regel
 - ### 3 Dreifache Ausführung: Original + zwei Kopien
