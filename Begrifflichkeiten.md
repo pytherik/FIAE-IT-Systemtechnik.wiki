@@ -1,4 +1,0 @@
-# Begrifflichkeiten
-
-## Abkürzungen
-## IHK
