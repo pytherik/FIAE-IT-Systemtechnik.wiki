@@ -16,7 +16,7 @@
 Die jeweiligen Befehle aller Dialekte können in fünf Kategorien eingeordnet werden:
   - ### [DDL (Data Definition Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#data-definition-language-ddl)
   - ### [DQL (Data Query Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#data-query-language-dql)
-  - ### [DML (Data Manipulation Language)]()
+  - ### [DML (Data Manipulation Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#data-manipulation-language-dml)
   - ### [DCL (Data Control Language)]()
   - ### [TCL (Transaction Control Language)]()
   - ### [Kommando-Tabelle]()  
