@@ -138,7 +138,15 @@ wie beispielsweise ein Softwareupdate.
 - ### Wiederherstellungszeit 
 
 # TOM - technische und organisatorische Massnahmen
-
-| Technische Massnahmen | Organisatorische Massnahmen |
-|-----------------------|-----------------------------|
-| erstens               | erstens                     |  
+## 1. Zutrittskontrolle
+| Technische Massnahmen                   | Organisatorische Massnahmen                   |
+|-----------------------------------------|-----------------------------------------------|
+|Alarmanlage                              |Personenkontrolle beim Pförtner / Empfang      |
+|Absicherung von Gebäudeschächten         |Protokollierung der Besucher / Besucherbuch    |
+|Automatisches Zugangskontrollsystem      |Schlüsselregelung / Schlüsselbuch              |
+|Biometrische Zugangssperren              |Sorgfältige Auswahl von Sicherheitspersonal    |
+|Chipkarten-/Transponder-Schließsystem    |Tragepflicht von Mitarbeiter- / Gästeausweisen |
+|Lichtschranken / Bewegungsmelder         |Videoüberwachung der Zugänge                   |
+|Manuelles Schließsystem                  |                                               |
+|Schließsystem mit Codesperre             |                                               |
+|Sicherheitsschlösser                     |                                               | 
