@@ -33,6 +33,6 @@ ergeben eine Prozesskette.
 
 
 
-# PAP (Programmablaufpl
+# PAP (Programmablaufplan)
 ![PAP_Switch](https://user-images.githubusercontent.com/62411607/227731231-18f3d86c-fdee-4cb0-b1ad-54cd414cc06f.png)
 an)
