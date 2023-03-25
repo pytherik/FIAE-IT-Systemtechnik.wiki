@@ -12,12 +12,12 @@
 - Oracle
 
 Die jeweiligen Befehle aller Dialekte können in fünf Kategorien eingeordnet werden:
-  - ### [DDL (Data Definition Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#data-definition-language-ddl)
-  - ### [DQL (Data Query Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#data-query-language-dql)
-  - ### [DML (Data Manipulation Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#data-manipulation-language-dml)
-  - ### [DCL (Data Control Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#data-control-language-dcl)
-  - ### [TCL (Transaction Control Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#transaction-control-language-tcl)
-  - ### [Kommando-Tabelle](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#kommandos-auf-einen-blick)  
+  - ### [DDL (Data Definition Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-definition-language-ddl)
+  - ### [DQL (Data Query Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-query-language-dql)
+  - ### [DML (Data Manipulation Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-manipulation-language-dml)
+  - ### [DCL (Data Control Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-control-language-dcl)
+  - ### [TCL (Transaction Control Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#transaction-control-language-tcl)
+  - ### [Kommando-Tabelle](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#kommandos-auf-einen-blick)  
 [Quelle geeksforgeeks](https://www.geeksforgeeks.org/sql-ddl-dql-dml-dcl-tcl-commands/)  
 
 ## Data Definition Language (DDL)
