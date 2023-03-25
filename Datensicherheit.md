@@ -1,7 +1,7 @@
 - # Datensicherheit
-  - ## ACID - Prinzip
+  - ## [ACID - Prinzip](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datensicherheit#das-acid-prinzip)
   - ## [Datensicherungsverfahren](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datensicherheit#datensicherungsverfahren-1)
-  - ## TOM (Technische und organisatorische Maßnahmen)
+  - ## [TOM (Technische und organisatorische Maßnahmen)]()
 
 
 ## Das ACID Prinzip
@@ -133,3 +133,5 @@ wie beispielsweise ein Softwareupdate.
 - ### Größe der Datenbank
 - ### Verfügbarkeit von Speicherplatz
 - ### Wiederherstellungszeit 
+
+# TOM - technische und organisatorische Massnahmen
