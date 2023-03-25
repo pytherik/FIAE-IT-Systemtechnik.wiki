@@ -196,4 +196,8 @@ wie beispielsweise ein Softwareupdate.
 |                                         |Weitergabe von Daten in anonymisierter oder    |
 |                                         |pseudonymisierter Form                         |
 
-## 5.-8. [Checkliste_Datenschutz audatis](https://www.audatis.de/wp-content/uploads/Checkliste_Datenschutz_TOM_nach_9_BDSG.pdf)
+## 5. Eingabekontrolle
+## 6. Auftragskontrolle
+## 7. Verfügbarkeitskontrolle
+## 8. Trennungsgebot
+### 5.-8. [Checkliste_Datenschutz audatis](https://www.audatis.de/wp-content/uploads/Checkliste_Datenschutz_TOM_nach_9_BDSG.pdf)
