@@ -2,4 +2,4 @@
 ## [PHP]()
 ## [Javascript]()
 ## --------------
-## [Begrifflichkeiten]()
+## [Begrifflichkeiten](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Begrifflichkeiten)
