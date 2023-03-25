@@ -43,7 +43,7 @@ um Operationen mit ihnen durchzuführen. Wenn ein SELECT auf eine Tabelle oder m
 angewendet wird, wird das Ergebnis in eine weitere temporäre Tabelle kompiliert, die vom Programm,  
 d.h. einem Front-End, angezeigt oder empfangen wird. 
 
-## DQL Kommando
+### DQL Kommando
 - SELECT
 
 ## Data Manipulation Language (DML)
@@ -52,7 +52,7 @@ Zu ihr gehören die meisten SQL-Anweisungen. Es sind SQL-Befehle, die sich mit d
 in der DB befassen.  Sie ist die Komponente der SQL-Anweisung, die den Zugriff auf Daten und die DB steuert.  
 Grundsätzlich sind DCL-Anweisungen mit DML-Anweisungen gruppiert.
 
-## DML Kommandos
+### DML Kommandos
 - INSERT
 - UPDATE
 - DELETE
@@ -63,7 +63,7 @@ Grundsätzlich sind DCL-Anweisungen mit DML-Anweisungen gruppiert.
 Enthält Befehle wie GRANT und REVOKE, die sich hauptsächlich mit den Rechten, Berechtigungen  
 und anderen Kontrollen des Datenbanksystems befassen.
 
-## DCL Kommandos
+### DCL Kommandos
 - GRANT
 - REVOKE
 
@@ -75,7 +75,7 @@ erfolgreich abgeschlossen sind. Wenn eine der Aufgaben fehlschlägt, schlägt di
 Daher hat eine Transaktion nur zwei Ergebnisse: Erfolg oder Misserfolg.  
 Um die Ausführung einer Transaktion zu steuern werden folgende Kommandos verwendet:  
 
-## TCL Kommandos
+### TCL Kommandos
 - BEGIN
 - COMMIT
 - ROLLBACK
