@@ -161,9 +161,8 @@ wie beispielsweise ein Softwareupdate.
 |Einsatz von Mobile Device Management     |Protokollierung der Besucher / Besucherbuch    |
 |Einsatz von VPN-Technologie              |Schlüsselregelung / Schlüsselbuch              |
 |Gehäuseverriegelungen                    |Sorgfältige Auswahl von Reinigungspersonal     |
-|Sperren von externen Schnittstellen (z.B.|                                               |
+|Sperren von externen Schnittstellen (z.B.|Sorgfältige Auswahl von Sicherheitspersonal    |
 |USB-Anschlüsse)                          |                                               |
-|Sorgfältige Ausw. von Sicherheitspersonal|                                               |
 |Verschlüsselung von Datenträgern         |                                               |
 |Verschlüsselung von Smartphones          |                                               |
 
@@ -184,4 +183,17 @@ wie beispielsweise ein Softwareupdate.
 |                                         |Systemadministratoren                          |
 |Verschlüsselung von Smartphones          |                                               |
 
-## 4.
+## 4. Weitergabekontrolle
+| Technische Massnahmen                   | Organisatorische Massnahmen                   |
+|-----------------------------------------|-----------------------------------------------|
+|                                         |Dokumentation der Empfänger von Daten und      |
+|Einrichtungen von VPN-Tunneln            |der Zeitspannen der geplanten Überlassung      |
+|                                         |bzw. vereinbarter Löschfristen                 |
+|E-Mail-Verschlüsselung                   |Erstellen einer Übersicht von regelmäßigen     |
+|                                         |Abruf- und Übermittlungsvorgängen              |
+|Sichere Transportbehälter/-verpackungen  |Sorgfältige Auswahl von Transportpersonal      |
+|                                         |und –fahrzeugen                                |
+|                                         |Weitergabe von Daten in anonymisierter oder    |
+|                                         |pseudonymisierter Form                         |
+
+## 5.-8. [Link audatis](https://www.audatis.de/wp-content/uploads/Checkliste_Datenschutz_TOM_nach_9_BDSG.pdf)
