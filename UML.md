@@ -29,13 +29,18 @@
   - ist eine Sicht auf das Verhalten. Modelliert wird welche Zustände ein Objekt,  
     Interface, etc. bei welchen Ereignissen annehmen kann?
 - ### Aktivitätsdiagramm
-  - detaillierte Darstellung von Abläufen im System inklusive Nebenläufigkeiten oder alternativen Entscheidungswegen.
+  - detaillierte Darstellung von Abläufen im System inklusive Nebenläufigkeiten  
+    oder alternativen Entscheidungswegen.
 - ### Sequenzdiagramm
-  - stellt den zeitlichen Ablauf des Informationsaustausches zwischen beliebigen Kommunikationspartnern eines Systems dar.
+  - stellt den zeitlichen Ablauf des Informationsaustausches zwischen beliebigen  
+    Kommunikationspartnern eines Systems dar.
 - ### Interaktionsübersichtsdiagramm
-  - verbindet die Interaktionsdiagramme auf einer Top-Level-Ebene und dient dabei der Strukturierung von Interaktionsdiagrammen.
+  - verbindet die Interaktionsdiagramme auf einer Top-Level-Ebene und dient dabei  
+    der Strukturierung von Interaktionsdiagrammen.
 - ### Timing-Diagramm
-  - visualisiert das exakte zeitliche Verhalten und die zeitliche Synchronisation von Klassen, Schnittstellen, etc.  
+  - visualisiert das exakte zeitliche Verhalten und die zeitliche  
+    Synchronisation von Klassen, Schnittstellen, etc.  
     Dieses Diagramm ist für zeitkritische Systeme wichtig.
 - ### Kommunikationsdiagramm
-  - stellt den Informationsaustausch auf mittlerem Abstraktionsniveau dar. Dabei steht der Überblick im Vordergrund.
+  - stellt den Informationsaustausch auf mittlerem Abstraktionsniveau dar.  
+    Dabei steht der Überblick im Vordergrund.
