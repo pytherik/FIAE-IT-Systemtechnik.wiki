@@ -32,4 +32,4 @@ wie beispielsweise ein Softwareupdate.
 
 
 ## Datensicherungsverfahren
-![Screenshot_20230325_110702](https://user-images.githubusercontent.com/62411607/227710846-95b80af2-58a7-454f-b783-ef25a7e846df.png)
+![Datensicherungsverfahren](https://user-images.githubusercontent.com/62411607/227710920-89b1bb08-47e9-48d8-8fb4-551e2c426f77.png)
