@@ -13,6 +13,7 @@
 - Oracle
 [weitere Infos zu SQL-Dialekten](https://learnsql.com/blog/what-sql-dialect-to-learn/)
 
+[Quelle geeksforgeeks](https://www.geeksforgeeks.org/sql-ddl-dql-dml-dcl-tcl-commands/)
 Die jeweiligen Befehle aller Dialekte können in fünf Kategorien eingeordnet werden:
   - ### DDL (Data Definition Language)
   - ### DQL (Data Query Language)
