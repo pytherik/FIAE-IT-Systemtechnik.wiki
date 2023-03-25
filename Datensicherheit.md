@@ -33,3 +33,7 @@ wie beispielsweise ein Softwareupdate.
 
 ## Datensicherungsverfahren
 ![Datensicherungsverfahren](https://user-images.githubusercontent.com/62411607/227710920-89b1bb08-47e9-48d8-8fb4-551e2c426f77.png)
+## 3-2-1 Backup Regel
+- ### 3 Kopien
+- ### 2 verschiedene Datenträgertypen
+- ### 1 externe Kopie "außer Haus"
