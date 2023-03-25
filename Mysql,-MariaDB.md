@@ -6,12 +6,12 @@
 > voll kompatibel zu SQL ist. Deswegen müssen beim Umzug von Daten in eine  
 > Datenbank eines anderen Anbieters Anpassungen in der Syntax erfolgen.
 ### Dialekte
+[weitere Infos zu SQL-Dialekten](https://learnsql.com/blog/what-sql-dialect-to-learn/)
 - standard SQL
 - PostgreSQL
 - Microsoft SQL Server
 - Mysql
 - Oracle
-[weitere Infos zu SQL-Dialekten](https://learnsql.com/blog/what-sql-dialect-to-learn/)
 
 [Quelle geeksforgeeks](https://www.geeksforgeeks.org/sql-ddl-dql-dml-dcl-tcl-commands/)  
 Die jeweiligen Befehle aller Dialekte können in fünf Kategorien eingeordnet werden:
