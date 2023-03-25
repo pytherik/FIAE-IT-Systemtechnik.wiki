@@ -29,6 +29,7 @@ ergeben eine Prozesskette.
 - Organisations-
 - Daten- 
 - Leistungsmodellierung
+![EPK_quiz](https://user-images.githubusercontent.com/62411607/227729476-f5d82970-28d6-4289-a7c2-83420c1c94b6.png)
 
 
 
