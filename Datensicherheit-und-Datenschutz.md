@@ -150,3 +150,38 @@ wie beispielsweise ein Softwareupdate.
 |Manuelles Schließsystem                  |                                               |
 |Schließsystem mit Codesperre             |                                               |
 |Sicherheitsschlösser                     |                                               | 
+
+## 2. Zugangskontrolle
+| Technische Massnahmen                   | Organisatorische Massnahmen                   |
+|-----------------------------------------|-----------------------------------------------|
+|Authentifikation mit Benutzer + Passwort |Benutzerberechtigungen verwalten               |
+|Authentifikation mit biometrischen Daten |Erstellen von Benutzerprofilen                 | 
+|Einsatz von Anti-Viren-Software          |Passwortvergabe / Passwortregeln               |
+|Einsatz von Firewalls                    |Personenkontrolle beim Pförtner / Empfang      |
+|Einsatz von Mobile Device Management     |Protokollierung der Besucher / Besucherbuch    |
+|Einsatz von VPN-Technologie              |Schlüsselregelung / Schlüsselbuch              |
+|Gehäuseverriegelungen                    |Sorgfältige Auswahl von Reinigungspersonal     |
+|Sperren von externen Schnittstellen (z.B.|                                               |
+|USB-Anschlüsse)                          |                                               |
+|Sorgfältige Ausw. von Sicherheitspersonal|                                               |
+|Verschlüsselung von Datenträgern         |                                               |
+|Verschlüsselung von Smartphones          |                                               |
+
+## 3. Zugriffskontrolle
+| Technische Massnahmen                   | Organisatorische Massnahmen                   |
+|-----------------------------------------|-----------------------------------------------|
+|Einsatz von Aktenvernichtern             |Anzahl der Administratoren auf das             |
+|                                         |„Notwendigste“ reduzieren                      |
+|Ordnungsgemäße Vernichtung von           |Einsatz von Dienstleistern zur Akten- und      |
+|Datenträgern (DIN 32757)                 |Datenvernichtung (möglichst mit Zertifikat)    |
+|Physische Löschung von Datenträgern vor  |Erstellen eines Berechtigungskonzepts          |
+|deren Wiederverwendung                   |                                               |
+|Protokollierung der Vernichtung von Daten|Passwortrichtlinie inkl. Länge und Wechsel     |
+|Protokollierung von Zugriffen auf        |                                               |
+|Anwendungen, insbesondere bei der        |Sichere Aufbewahrung von Datenträgern          |
+|Eingabe, Änderung und Löschung von Daten |                                               |
+|Verschlüsselung von Datenträgern         |Verwaltung der Benutzerrechte durch            |
+|                                         |Systemadministratoren                          |
+|Verschlüsselung von Smartphones          |                                               |
+
+## 4.
