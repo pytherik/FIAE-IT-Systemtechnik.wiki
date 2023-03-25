@@ -10,7 +10,7 @@ Event Driven Process Chain
 - wesentliches Element der Architektur integrierter Informationssysteme (ARIS).
 - vielschichtiges, übersichtliches Gesamtkonstrukt
 - Prozesse lassen sich einzeln nachverfolgen
-- zeitlich logischer Ablauf gut nachzuvollziehbar
+- zeitlich logischer Ablauf gut nachvollziehbar
 - Teilbereiche leichter zu analysieren
 
 ### Grundelemente
