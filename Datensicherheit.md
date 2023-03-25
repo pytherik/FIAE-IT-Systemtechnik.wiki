@@ -10,8 +10,10 @@
 Das ACID Prinzip beinhaltet grundlegende Regeln zum **effizienten und effektiven** Umgang mit  
 **Datenbanktransaktionen** um **Konsistenz und Zuverlässigkeit** zu gewährleisten.
 
-### **A**tomicy (**A**tomizität)
+### Atomicy (Atomarität)
 Sequenzen von Datei-Operationen werden immer nur vollständig ausgeführt - **ganz oder gar nicht**
 
-### **C**onsistency (**C**onsistenz)
-
+### Consistency (Konsistenz)
+- Sicherstellen, dass nur **gültige und korrekte** Daten gespeichert werden
+- Constraints (Einschränkungen) sorgen für die Einhaltung von **Datenbeziehungen**   
+  zwischen Tabellen und verhindern Duplikate
