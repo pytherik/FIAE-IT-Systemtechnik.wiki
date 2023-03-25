@@ -14,11 +14,12 @@
 - Oracle
 
 Die jeweiligen Befehle aller Dialekte können in fünf Kategorien eingeordnet werden:
-  - ### DDL (Data Definition Language)
-  - ### DQL (Data Query Language)
-  - ### DML (Data Manipulation Language)
-  - ### DCL (Data Control Language)
-  - ### TCL (Transaction Control Language)  
+  - ### [DDL (Data Definition Language)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Mysql,-MariaDB#data-definition-language-ddl)
+  - ### [DQL (Data Query Language)]()
+  - ### [DML (Data Manipulation Language)]()
+  - ### [DCL (Data Control Language)]()
+  - ### [TCL (Transaction Control Language)]()
+  - ### [Kommando-Tabelle]()  
 [Quelle geeksforgeeks](https://www.geeksforgeeks.org/sql-ddl-dql-dml-dcl-tcl-commands/)  
 
 ## Data Definition Language (DDL)
