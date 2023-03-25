@@ -13,13 +13,13 @@
 - Mysql
 - Oracle
 
-[Quelle geeksforgeeks](https://www.geeksforgeeks.org/sql-ddl-dql-dml-dcl-tcl-commands/)  
 Die jeweiligen Befehle aller Dialekte können in fünf Kategorien eingeordnet werden:
   - ### DDL (Data Definition Language)
   - ### DQL (Data Query Language)
   - ### DML (Data Manipulation Language)
   - ### DCL (Data Control Language)
-  - ### TCL (Transaction Control Language)
+  - ### TCL (Transaction Control Language)  
+[Quelle geeksforgeeks](https://www.geeksforgeeks.org/sql-ddl-dql-dml-dcl-tcl-commands/)  
 
 ## Data Definition Language (DDL)
 
