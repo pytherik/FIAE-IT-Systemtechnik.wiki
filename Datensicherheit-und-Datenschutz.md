@@ -139,3 +139,6 @@ wie beispielsweise ein Softwareupdate.
 
 # TOM - technische und organisatorische Massnahmen
 
+| Technische Massnahmen | Organisatorische Massnahmen |
+|-----------------------|-----------------------------|
+| erstens               | erstens                     |  
