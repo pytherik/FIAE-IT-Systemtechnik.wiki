@@ -31,7 +31,7 @@
 - ### Aktivitätsdiagramm
   - detaillierte Darstellung von Abläufen im System inklusive Nebenläufigkeiten  
     oder alternativen Entscheidungswegen.
-- ### Sequenzdiagramm
+- ### {Sequenzdiagramm](https://mi-learning.mi.hs-offenburg.de/SWE/UML/sequenzDiagramm/fakten/index.html)
   - stellt den zeitlichen Ablauf des Informationsaustausches zwischen beliebigen  
     Kommunikationspartnern eines Systems dar.
 - ### Interaktionsübersichtsdiagramm
