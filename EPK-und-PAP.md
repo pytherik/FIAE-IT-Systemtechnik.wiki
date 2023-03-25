@@ -8,6 +8,10 @@ Event Driven Process Chain
   - auf Logik basierendes Konzept
 - eindeutige Beschreibung laufender Prozesse
 - wesentliches Element der Architektur integrierter Informationssysteme (ARIS).
+- vielschichtiges, übersichtliches Gesamtkonstrukt
+- Prozesse lassen sich einzeln nachverfolgen
+- zeitlich logischer Ablauf gut nachzuvollziehbat 
+- Teilbereiche leichter zu analysieren
 
 ### Grundelemente
 
@@ -23,10 +27,6 @@ ergeben eine Prozesskette.
 - Daten- 
 - Leistungsmodellierung
 
-- vielschichtiges, übersichtliches Gesamtkonstrukt
-- Prozesse lassen sich einzeln nachverfolgen
-- zeitlich logischer Ablauf gut nachzuvollziehbat 
-- Teilbereiche leichter zu analysieren
 
 
 # PAP (Programmablaufplan)
