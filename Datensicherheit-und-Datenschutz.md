@@ -1,7 +1,7 @@
 - # Datensicherheit
-  - ## [ACID - Prinzip](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datensicherheit#das-acid-prinzip)
-  - ## [Datensicherungsverfahren](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datensicherheit#datensicherungsverfahren-1)
-  - ## [TOM (Technische und organisatorische Maßnahmen)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datensicherheit#tom---technische-und-organisatorische-massnahmen)
+  - ## [ACID - Prinzip](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datensicherheit-und-Datenschutz#das-acid-prinzip)
+  - ## [Datensicherungsverfahren](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datensicherheit-und-Datenschutz#datensicherungsverfahren-1)
+  - ## [TOM (Technische und organisatorische Maßnahmen)](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datensicherheit-und-Datenschutz#tom---technische-und-organisatorische-massnahmen)
 
 
 ## Das ACID Prinzip
