@@ -32,8 +32,7 @@ $a = $b;   // $a bekommt den Wert von $b an neuem Speicherplatz
 ### Erstellen eines numerischen Arrays
 > Numerische Arrays sind indiziert, das heißt auf die in ihnen 
 > gespeicherten Werte kann über einen numerischen Index zugegriffen werden,  
-> während die Werte assoziativer Arrays über deren Schlüsselwörter (keys)  
-> ausgelesen werden.   
+> während die Werte assoziativer Arrays über deren Schlüsselwörter (keys) ausgelesen werden.   
 
 ```php
 $arr1 = array();  // veraltete Methode
