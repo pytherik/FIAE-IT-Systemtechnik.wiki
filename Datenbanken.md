@@ -3,7 +3,7 @@
 ## [Datenbanksystem](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datenbanken#datenbanksystem-1)
 ## [Datenbankmanagementsystem](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datenbanken#datenbankmanagementsystem-1)
 ## [Client-Server-Architektur](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datenbanken#client-server-architektur-1)
-## [3-Schichten-Architektur]()
+## [3-Schichten-Architektur](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datenbanken#3-schichten-architektur-1)
 
 # Datenbanksystem
 
