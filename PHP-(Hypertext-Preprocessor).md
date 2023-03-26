@@ -1,6 +1,6 @@
 # PHP (Hypertext Preprocessor)
 
-- ## [Variablen]()
+- ## [Variablen](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#variablen)
 - ## [Arrays]()
 - ## [phpstorm]()
 
