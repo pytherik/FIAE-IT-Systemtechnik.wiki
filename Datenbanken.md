@@ -43,7 +43,7 @@
 ## Mehrbenutzerbetrieb durch Transaktionen 
 
 ### Transaktion
-- Folge von Datenmanipulationsanweisungen (INSERT, UPDATE, DELETE vgl. [DML]())
+- Folge von Datenmanipulationsanweisungen (INSERT, UPDATE, DELETE vgl. [DML](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-manipulation-language-dml))
   - werden als atomare Einheit ausgeführt
 - eine Transaktion überführt einen konsistenten DB-Zustand in einen wiederum konsistenten DB-Zustand
 - hat die [ACID-Eigenschaften]()
