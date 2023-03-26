@@ -52,19 +52,36 @@ echo $arr3[2];    // Ausgabe: drei
 ### Hinzufügen neuer Werte
 fügt einen neuen Wert mit Index = maxIndex + 1 hinzu:
 ```php
-$arr3[] = 4;      // $arr[3] hat nun den Wert 4
+array_push($arr3, 4); // gibt in phpstorm eine Warnung, da bei 'array_push' 
+                      // mehrere Werte erwartet werden
+$arr3[] = 4;          // $arr[3] hat nun den Wert 4
 echo "<pre>";
 print_r($test);
 echo "</pre>";
-//* Ausgabe
-Array
-(
-    [0] => eins
-    [1] => 2
-    [2] => drei
-    [3] => 4
-) 
-*//
+//* Ausgabe Array
+            (
+                 [0] => eins
+                 [1] => 2
+                 [2] => drei
+                 [3] => 4
+            ) *//
+```
+mehrere Werte hinzufügen und löschen eines Wertes:
+```php
+array_push($arr3, 'fünf', 6);
+unset($arr3[4]);
+
+echo "<pre>";
+print_r($arr3);
+echo "</pre>";Array
+// Index [3] ist nicht mehr vorhanden!
+//* Ausgabe (
+                [0] => eins
+                [1] => 2
+                [2] => drei
+                [4] => fünf
+                [5] => 6
+            ) *//
 ```
 ## phpstorm
 > Installation 
