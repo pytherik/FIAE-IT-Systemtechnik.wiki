@@ -41,39 +41,41 @@
 
 
 ## Mehrbenutzerbetrieb durch Transaktionen 
+> Sorgt für sequenziellen Ablauf von Datenmanipulationen.  
+> Es werden niemals zwei Datenmanipulationen gleichzeitig ausgeführt!
 
 ### Transaktion
 - Folge von Datenmanipulationsanweisungen (INSERT, UPDATE, DELETE vgl. [DML](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-manipulation-language-dml))
   - werden als atomare Einheit ausgeführt
 - eine Transaktion überführt einen konsistenten DB-Zustand in einen wiederum konsistenten DB-Zustand
-- hat die [ACID-Eigenschaften]()
+- hat die [ACID-Eigenschaften](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datensicherheit-und-Datenschutz#das-acid-prinzip)
 
- 
+## Sicherstellen der Datenintegrität 
 
-Sicherstellen der Datenintegrität 
+### Festlegung von Regeln
+- wie dürfen Daten verändert werden
+- was sind zulässige Werte
+  - bei Geldüberweisungen ein Oberlimit
+  - wichtige Daten dürfen nicht fehlen  
 
-Mit Hilfe von Regeln im DBMS kann festgelegt werden wie die Daten verändert werden dürfen, respektive was zulässige Werte sind. Z.B. könnte bei Geldüberweisungen eine Oberlimit festgelegt werden, oder man legt z.B. fest, dass wichtige Daten nicht fehlen dürfen. 
+## Anfrageoptimierung
 
- 
+> Teilweise sehr komplexe Mechanismen sorgen für eine möglichst schnelle Reaktionszeit. 
 
-Anfrageoptimierung 
+## Anwendungsunterstützung 
 
-Damit Anfragen an die Datenbank so schnell wie möglich beantwortet werden können, stellt das DBMS verschiedene, teilweise sehr komplexe Mechanismen zur Verfügung, die für eine möglichst schnelle Reaktionszeit sorgen. 
+- Trigger 
+  - löst eine Aktion in der Datenbank aus, wenn ein bestimmtes Ereignis eingetreten ist
+  - häufig bei Einfüge- oder Änderungsoperationen
+- Stored Procedures 
+  - Ausführen von Skripten in der Datenbank
+  - automatische Backups nach vorgegebener Zeit u.a. 
 
- 
+## Sprachen 
 
-Anwendungsunterstützung 
+## Datensprachen als Schnittstelle 
 
-Gewisse DBMS bieten zur Unterstützung von Datenbankapplikationen Trigger und Stored Procedures an. Ein Trigger löst eine Aktion in der Datenbank aus, wenn ein bestimmtes Ereignis eingetreten ist, häufig bei Einfüge- oder Änderungsoperationen. Stored Procedures dienen dem Ausführen von Skripten in der Datenbank, z.B. automatische Backups jeden Abend. 
-
- 
-
-Sprachen 
-
-Als Schnittstelle stellt das DMBS Datensprachen für die folgenden Zwecke zur Verfügung 
-
-Datenabfrage und -manipulation (DML – Data Manipulation Language) 
-
-Verwaltung der Datenbank und Definition der Datenstrukturen (DDL – Data Definition Language) 
-
-Berechtigungssteuerung (DCL – Data Control Language)
+- Datenabfrage und -manipulation ([DML](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-manipulation-language-dml))) 
+- Verwaltung der Datenbank
+- Definition der Datenstrukturen ([DDL](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-definition-language-ddl))) 
+- Berechtigungssteuerung ([DCL](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-control-language-dcl)))
