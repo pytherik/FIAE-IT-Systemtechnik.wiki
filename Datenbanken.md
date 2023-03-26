@@ -20,29 +20,33 @@
 
 [Datenbank Definition](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FGrundlagen%20Datenbanken%2FTagesinhalte.one%7C85776586-2b9c-47f6-af05-f33b98c3bd27%2FDatenbank%20Definition%7C221bddfd-eae7-4b28-9af1-6bf9bd76cbb6%2F%29&wdorigin=NavigationUrl) 
 
- 
+## Datenbankmanagementsystem 
 
-Datenbankmanagementsystem 
+> Software, die den Datenbestand verwaltet und Zugriff auf ihn gewährt. 
 
-Beim DBMS handelt es sich um eine Software, die den Datenbestand verwaltet und Zugriff auf ihn gewährt. 
+## Aufgaben des Datenbankmanagementsystems 
 
- 
+- DBMS-abhängig 
+- erfüllt viele zentrale Aufgaben 
 
-Aufgaben des Datenbankmanagement 
 
-Je nach gewähltem DBMS erfüllt dieses viele weitere zentrale Aufgaben: 
 
- 
+## Datensicherheit 
 
-Datensicherheit 
+- Daten verteilt abspeichern oder kopieren
+- regelmäßige Backups erstellen
+- regelt durch Vergabe von Rechten welcher Benutzer was mit welchen Daten machen darf
+  - nur lesen
+  - lesen und schreiben usw. 
 
-Die Daten werden verteilt abgespeichert oder kopiert und es werden regelmäßige Backups erstellt. Zudem regelt das DBMS mit Hilfe von Benutzerrechten wer auf welche Daten zugreifen darf und wer Leserechte und wer nur Schreibrechte besitzt. 
 
- 
+## Mehrbenutzerbetrieb durch Transaktionen 
 
-Mehrbenutzerbetrieb durch Transaktionen 
-
-Wenn ein Benutzer Daten abändert, so sind diese in einer Transaktion. D.h. andere Benutzer dürfen erst nach Abschluss der Transaktion wieder auf diese Daten zugreifen. Somit wird verhindert, dass mehrere Benutzer gleichzeitig dieselben Daten ändern und Konflikte entstehen. 
+### Transaktion
+- Folge von Datenmanipulationsanweisungen (INSERT, UPDATE, DELETE vgl. [DML]())
+  - werden als atomare Einheit ausgeführt
+- eine Transaktion überführt einen konsistenten DB-Zustand in einen wiederum konsistenten DB-Zustand
+- hat die [ACID-Eigenschaften]()
 
  
 
