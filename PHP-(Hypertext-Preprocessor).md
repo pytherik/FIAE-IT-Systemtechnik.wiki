@@ -24,12 +24,48 @@ $a = &$b; // $a referenziert $b, zeigt auf denselben Speicherplatz
 ```
 ### (2) Call by value
 ```php
-$a = $b   // $a bekommt den Wert von $b an neuem Speicherplatz
-          // das heißt: ändert sich $a, dann bleibt $b wie sie ist
+$a = $b;   // $a bekommt den Wert von $b an neuem Speicherplatz
+           // das heißt: ändert sich $a, dann bleibt $b wie sie ist
 ```
 
 ## Arrays
+### Erstellen eines numerischen Arrays
+> Numerische Arrays sind indiziert, das heißt auf die in ihnen 
+> gespeicherten Werte kann über einen numerischen Index zugegriffen werden,  
+> während die Werte assoziativer Arrays über deren Schlüsselwörter (keys)  
+> ausgelesen werden.   
 
+```php
+$arr1 = array();  // veraltete Methode
+$arr2 = [];       // beide Arrays sind leer
+
+$arr3 = ['eins', 2, 'drei']; 
+echo $arr3[0];    // Ausgabe: eins
+echo $arr3[1];    // Ausgabe: 2
+echo $arr3[2];    // Ausgabe: drei
+```
+- Indizes sind fortlaufende Integer
+- bei Löschungen entstehen Lücken in der Numerierung
+- manuelle indizierung ist frei wählbar
+  - $arr4[2] = 'hallo'; // $arr4[0] und $arr4[1] haben keine Werte
+
+### Hinzufügen neuer Werte
+fügt einen neuen Wert mit Index = maxIndex + 1 hinzu:
+```php
+$arr3[] = 4;      // $arr[3] hat nun den Wert 4
+echo "<pre>";
+print_r($test);
+echo "</pre>";
+//* Ausgabe
+Array
+(
+    [0] => eins
+    [1] => 2
+    [2] => drei
+    [3] => 4
+) 
+*//
+```
 ## phpstorm
 > Installation 
 Für live server in debian linux :+1: 
