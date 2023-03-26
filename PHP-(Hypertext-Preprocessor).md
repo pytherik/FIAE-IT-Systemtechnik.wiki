@@ -37,17 +37,17 @@ $ sudo apt-install php-cgi
 ### PHP-CLI (Command Line Interface)
 - ermöglicht Interaktion mit PHP über das Terminal
 
-## Keyboard Shortcuts
+# Keyboard Shortcuts
 
 ### * = custom setting
-| Aktion                               | Kurzbefehl                 |
-|--------------------------------------|----------------------------|
-| Open Settings                        | Strg + Alt + S             |
-| Move Line                            | Alt + Shift + up, down     |
-| Delete Line                          | Strg + Y                   |
-| Add Selection for next occurency     | Alt + J                    |
-| Unselect occurency                   | Alt + Shift + J            |
-| Increase Fontsize                    | Alt + Shift + . (dot)      |
+| Aktion                               | Kurzbefehl                 | Aktion                               | Kurzbefehl                 |
+|--------------------------------------|----------------------------|--------------------------------------|----------------------------|
+| Open Settings                        | Strg + Alt + S             | Reformat Line                        | Alt + Shift + L            |
+| Move Line                            | Alt + Shift + up, down     | Reformat File                        | Strg + Alt + Shift + L     |
+| Delete Line                          | Strg + Y                   | Auto Indent                          | Strg + Alt + I             |
+| Add Selection for next occurency     | Alt + J                    | Move Caret to matching brace         | Strg + Shift + M           |
+| Unselect occurency                   | Alt + Shift + J            | *Show Emojis                         | AltGr + E                  | 
+| Increase Fontsize                    | Alt + Shift + . (dot)      | *Hide Project Sidebar                | Alt + 1                    |
 | Decrease Fontsize                    | Alt + Shift + , (comma)    |
 | Toggle Case                          | Strg + Shift + U           |
 | *Indent (unindent) Lines (selection) | Strg + Alt + Shift + 9 (8) | 
@@ -59,9 +59,8 @@ $ sudo apt-install php-cgi
 | *New PHP File                        | AltGr + P                  |
 | *New Stylesheet/CSS File             | AltGr + C                  |
 | *New javaScript File                 | AltGr + S                  |
-| Reformat Line                        | Alt + Shift + L            |
-| Reformat File                        | Strg + Alt + Shift + L     |
-| Auto Indent                          | Strg + Alt + I             |
-| Move Caret to matching brace         | Strg + Shift + M           |
-| *Show Emojis                         | AltGr + E                  | 
+
+
+
+
 
