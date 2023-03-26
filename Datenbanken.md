@@ -1,3 +1,10 @@
+# Datenbanken
+
+## [Datenbanksystem]()
+## [Datenbankmanagementsystem]()
+## [Client-Server-Architektur]()
+## [3-Schichten-Architektur]()
+
 # Datenbanksystem
 
 ![datenbanksystem](https://user-images.githubusercontent.com/62411607/227759113-1e000810-cfd5-42ed-9762-20006c51e668.jpeg)
@@ -79,3 +86,41 @@
 - Verwaltung der Datenbank
 - Definition der Datenstrukturen ([DDL](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-definition-language-ddl))) 
 - Berechtigungssteuerung ([DCL](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-control-language-dcl)))
+
+## Client-Server-Architektur
+
+## 3-Schichten-Architektur
+(3-Schichten Modell)
+
+### Modell der 3-Schichten-Architektur (ANSI/SPARC Komitee)
+> wichtig zur Einhaltung der Anforderungen eines Datenbanksystems
+[Quelle](https://www.datenbanken-verstehen.de/datenbankdesign/drei-schichten-architektur/)
+- Grundlage moderner Datenbanken.  
+- Aufteilung in Schichten zu bestimmten Zwecken
+  - intern-physische Schicht - Entgegennahme
+  - konzeptionell-logische Schicht - strukturierte Ablage
+  - externe Schicht - Verfügbarmachung
+- Definition von Transformationsregeln für den Informationsaustausch
+
+
+Auf diesem Modell baut nachfolgend das Datenbankdesign auf in dem sich die Architekturschichten widerspiegeln.  
+Das Datenbankdesign wird für die konkrete Implementierung von Datenbanken benötigt.
+
+## Interne Schicht
+
+- beschreibt die physischen Speicherstrukturen und Zugriffsmechanismen einer Datenbank.
+- implementiert ein Schema zur Speicherung und Verwaltung von Daten
+  - Datenaufbau
+  - Speicherung von Daten
+  - Zugriffsverfahren, Abrufen der gespeicherten Daten
+- beschreibt die Art und Weise wie Daten gespeichert werden
+- das [physische Datenbankdesign](https://www.datenbanken-verstehen.de/datenbankdesign/datenbank-design/physisches-datenbankdesign/) trifft Festlegungen bei der Realisierung eines Datenbankmodells
+
+Um die Daten für höhere Ebenen verfügbar zu machen, gibt es Transformationsregeln zwischen den Schichten. Dabei gibt es aber nur eine Verbindung zwischen zwei direkt übereinanderliegenden Ebenen.
+
+### Transformationsprozess der konzeptionellen-internen Ebene
+- Regeln für den Datenaustausch zwischen internem und konzeptionellem Schema
+- wie ist auf die Daten aus dem internen Schema zuzugreifen
+- Änderungen im internen Schema haben keine Auswirkungen auf die konzeptionelle Ebene
+  - nur die Transformationsregeln müssen angepasst werden,  
+    um den Zugriff auf physisch gespeicherte Daten weiterhin zu ermöglichen (Anpassung der Zugriffspfade)
