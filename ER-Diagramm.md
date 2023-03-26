@@ -1,2 +1,0 @@
-# ER Diagramm (Entity Relations)
-
