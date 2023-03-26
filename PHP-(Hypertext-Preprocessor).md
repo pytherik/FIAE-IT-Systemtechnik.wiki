@@ -36,3 +36,31 @@ $ sudo apt-install php-cgi
 ### PHP-CLI (Command Line Interface)
 - ermöglicht Interaktion mit PHP über das Terminal
 
+## Keyboard Shortcuts
+
+### * = custom setting
+| Aktion                               | Kurzbefehl                 |
+|--------------------------------------|----------------------------|
+| Open Settings                        | Strg + Alt + S             |
+| Move Line                            | Alt + Shift + up, down     |
+| Delete Line                          | Strg + Y                   |
+| Add Selection for next occurency     | Alt + J                    |
+| Unselect occurency                   | Alt + Shift + J            |
+| Increase Fontsize                    | Alt + Shift + . (dot)      |
+| Decrease Fontsize                    | Alt + Shift + , (comma)    |
+| Toggle Case                          | Strg + Shift + U           |
+| *Indent (unindent) Lines (selection) | Strg + Alt + Shift + 9 (8) | 
+| Toggle Zen Mode                      | Strg + Alt + Shift + Z     |
+| Toggle Insert/Overwrite Mode         | Einfg                      |
+| Open/Close Terminal                  | F12, *Alt T                |
+| *Soft Wrap                           | Alt + <                    |
+| *Show/Hide Line Numbers              | Alt + Shift + >            |
+| *New PHP File                        | AltGr + P                  |
+| *New Stylesheet/CSS File             | AltGr + C                  |
+| *New javaScript File                 | AltGr + S                  |
+| Reformat Line                        | Alt + Shift + L            |
+| Reformat File                        | Strg + Alt + Shift + L     |
+| Auto Indent                          | Strg + Alt + I             |
+| Move Caret to matching brace         | Strg + Shift + M           |
+| *Show Emojis                         | AltGr + E                  | 
+
