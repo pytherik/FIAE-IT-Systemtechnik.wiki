@@ -2,7 +2,7 @@
 
 - ## [UML Unified Modeling Language](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Diagramme#unified-modeling-language-uml)
   - ### [Use-Case-Diagramm](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Diagramme#use-case-diagramm-anwendungsfall-diagramm)
-  - ### [Sequenzdiagramm]()
+  - ### [Sequenzdiagramm](https://mi-learning.mi.hs-offenburg.de/SWE/UML/sequenzDiagramm/fakten/index.html)
 - ## [EPK Ereignisgesteuerte Prozesskette](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Diagramme#epk-ereignisgesteuerte-prozesskette-1)
 - ## [PAP Programmablaufplan]()
 - ## [ER Entity Relations Model]()
