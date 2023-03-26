@@ -8,6 +8,26 @@
 
 ## Variablen
 
+|Zeichen   |Funktion                 |
+|----------|-------------------------|
+|$a        |Dollarzeichen f. Variable|
+|=         |Zuweisung                |
+|==        |Vergleich                |
+|===       |Vergleich incl. Datentyp |
+|$a = &$b  |Referenzzuweisung (1)    |
+|$a = $b   |Wertzuweisung     (2)    |
+
+### (1) Call by reference
+```php
+$a = &$b; // $a referenziert $b, zeigt auf denselben Speicherplatz
+          // das heißt: ändert sich $a, dann ändert sich auch $b
+```
+### (2) Call by value
+```php
+$a = $b   // $a bekommt den Wert von $b an neuem Speicherplatz
+          // das heißt: ändert sich $a, dann bleibt $b wie sie ist
+```
+
 ## Arrays
 
 ## phpstorm
