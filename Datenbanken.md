@@ -18,7 +18,7 @@
 - direkter Zugriff nur zu administrativen Tätigkeiten, z.B. Backup erstellen
 
 
-[Datenbank Definition](onenote:#Datenbank%20Definition&section-id={5AC3B18D-7593-4937-AD01-4343BD30B20E}&page-id={5E61C8D0-0A91-49FF-963E-8D564D8F7273}&end&base-path=https://bbqberlin-my.sharepoint.com/personal/m_neumann_bbq_de/Documents/Notizb%C3%BCcher/Ausbildungsordner/Grundlagen%20Datenbanken.one) 
+[Datenbank Definition](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FGrundlagen%20Datenbanken%2FTagesinhalte.one%7C85776586-2b9c-47f6-af05-f33b98c3bd27%2FDatenbank%20Definition%7C221bddfd-eae7-4b28-9af1-6bf9bd76cbb6%2F%29&wdorigin=NavigationUrl) 
 
  
 
