@@ -91,7 +91,7 @@
 
 ## 3-Schichten-Architektur
 (3-Schichten Modell)
-
+[Link OneNote](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FGrundlagen%20Datenbanken%2FTagesinhalte.one%7C85776586-2b9c-47f6-af05-f33b98c3bd27%2F3-Schichten%20Modell%7C4e954d1e-5299-4ece-bdfb-f50391a21d58%2F%29&wdorigin=NavigationUrl)
 ### Modell der 3-Schichten-Architektur (ANSI/SPARC Komitee)
 > wichtig zur Einhaltung der Anforderungen eines Datenbanksystems
 [Quelle](https://www.datenbanken-verstehen.de/datenbankdesign/drei-schichten-architektur/)
@@ -153,8 +153,26 @@ Auf Basis dieses Modells werden den externen Schemata bzw. Anwendersichten Über
 - Themen- und Benutzer-spezifisch 
   - Zugriffsschutz, 
   - Datenschutz,
-  - Zugriffsberechtigungen verwalte
+  - Zugriffsberechtigungen verwalten
 - Änderungen wirken sich nicht auf die externe Sicht aus
 - bei Änderung im logischen Modell gibt sind  
   lediglich Anpassungen in den Transformationsregeln notwendig  
     - garantiert Datenunabhängigkeit, die ein modernes Datenbanksystem gewährleisten sollte
+
+## externe Schicht
+- mehrere Sichten für Benutzer
+  - beschreiben die Eigenschaften einer Gruppe von Anwendern
+  - sehen nur einen Teil der hinterlegten Daten
+- Datenmodell und übrige Daten der logischen Ebene bleiben in der Regel verborgen
+  - Benutzer bekommen nur die Informationen bzw. Daten zu sehen, die sie sehen dürfen
+  - Zugriff auf [konzeptionelle Schicht](https://www.datenbanken-verstehen.de/datenbankdesign/drei-schichten-architektur/konzeptionelle-schicht/) nicht möglich
+- Anpassungen und Verwaltung durch Datenbankentwickler
+- Unabhängigkeit der Schichten durch Trennung der externen Sicht von der konzeptionellen Ebene
+- Sichten werden Anwendungen zur Verfügung gestellt oder in diese integriert
+
+### Transformationsprozess der externen-konzeptionellen Ebene
+- Transformationsprozess wie zwischen der konzeptionellen und internen Sicht
+- beinhaltet Regeln der Datenbereitstellung und Zugriffe und führt diese durch. 
+
+In der Transformation wird hinterlegt in welchem Zusammenhang externe und konzeptionelle Sicht stehen,  
+also welche Daten bereitgestellt werden sollen.
