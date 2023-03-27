@@ -12,7 +12,7 @@
 |----------|-------------------------|
 |$a        |Dollarzeichen f. Variable|
 |=         |Zuweisung                |
-|==        |Vergleich                |
+|==        |Vergleichsoperator       |
 |===       |Vergleich incl. Datentyp |
 |$a = &$b  |Referenzzuweisung (1)    |
 |$a = $b   |Wertzuweisung     (2)    |
