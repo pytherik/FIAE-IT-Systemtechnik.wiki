@@ -53,7 +53,7 @@ fügt einen neuen Wert mit Index = maxIndex + 1 hinzu:
 ```php
 array_push($arr3, 4); // gibt in phpstorm eine Warnung, da bei 'array_push' 
                       // mehrere Werte erwartet werden
-$arr3[] = 4;          // $arr[3] hat nun den Wert 4
+$arr3[] = 4;          // $arr3[3] hat nun den Wert 4
 echo "<pre>";
 print_r($test);
 echo "</pre>";
