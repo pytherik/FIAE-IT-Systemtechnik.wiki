@@ -1,7 +1,7 @@
 # PHP (Hypertext Preprocessor)
 
 - ## [Variablen](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#variablen)
-- ## [Arrays](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#arrays):+1:
+- ## [Arrays](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#arrays)
 - ## [phpstorm](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#phpstorm)
   - [Shortcuts](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#keyboard-shortcuts)
 
