@@ -84,8 +84,7 @@ echo "</pre>";Array
 ```
 ## phpstorm
 > Installation 
-Für live server in debian linux :+1:
-
+Für live server in debian linux 
 ```
 $ sudo snap install phpstorm --classic
 $ sudo apt-install php-cgi
