@@ -49,14 +49,13 @@ echo $arr3[2];    // Ausgabe: drei
   - $arr4[2] = 'hallo'; // $arr4[0] und $arr4[1] haben keine Werte
 
 ### Hinzufügen neuer Werte
-fügt einen neuen Wert mit Index = maxIndex + 1 hinzu:
+fügt einen neuen Wert mit Index = lastIndex + 1 hinzu:
 ```php
-array_push($arr3, 4); // gibt in phpstorm eine Warnung, da bei 'array_push' 
-                      // mehrere Werte erwartet werden
-$arr3[] = 4;          // $arr3[3] hat nun den Wert 4
+$arr3[] = 4;             // $arr3[3] hat nun den Wert 4
+
 echo "<pre>";
 print_r($test);
-echo "</pre>";
+echo "</pre>";   
 //* Ausgabe Array
             (
                  [0] => eins
@@ -81,6 +80,19 @@ echo "</pre>";Array
                 [4] => fünf
                 [5] => 6
             ) *//
+```
+## Array functions
+
+[PHP Manual: array functions](https://www.php.net/manual/en/ref.array.php)
+```php
+echo array_sum([1,2.3,'hallo',6]);
+9.3                                // Strigs haben den Wert 0
+echo array_sum(['eins', 'plus', 'eins']);
+0
+echo array_sum([0x10, 0x30]);
+64                                 // funktioniert mit Hexadezimalzahlen
+echo array_sum([0b1111, 0b0101]);
+20                                 // und auch binär!
 ```
 ## phpstorm
 > Installation 
