@@ -280,5 +280,5 @@ Die Dritte Normalform eliminiert auch die meisten Anomalien in einer Datenbank, 
 
 ### Beispiel unnormalisierte Rechnungsinformation
 
-![nullte_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229300178-8a2ab87e-dc89-41d6-a198-7d83ad447731.jpg)
+![nullte_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229300178-8a2ab87e-dc89-41d6-a198-7d83ad447731.jpg)  
 viele Informationen liegen eindeutig unnormalisiert vor.
