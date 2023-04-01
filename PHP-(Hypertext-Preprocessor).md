@@ -215,16 +215,16 @@ eins- zwei- drei- vier
 ### Funktionsaufbau
 ```php
                 Datentypen der Argumente
-              ↓¯¯¯¯¯¯¯¯¯¯¯¯|¯¯¯¯¯¯¯¯¯¯¯¯|    arg
-Funktionsname ↓   arg      ↓    arg     ↓     ↓  Rückgabe Datentyp
+              ↓¯¯¯¯¯¯¯¯¯¯¯¯↓¯¯¯¯¯¯¯¯¯¯¯¯↓   
+Funktionsname ↓   Arg      ↓    Arg     ↓    Arg      Rückgabe Datentyp
           ↓   ↓    ↓       ↓     ↓      ↓     ↓       ↓
 function foo(int $var1, string $var2, array $arr1): array
 
-{                                        ¯|
-                                          |
-  return $array = [$var1, $var2, $arr1];  |← Funktionsrumpf
-                                          |
-}                                        _|
+{                                        
+                                         //
+  return $array = [$var1, $var2, $arr1]; // Funktionsrumpf
+                                         //
+}                                        
 Funktionsaufruf
 ↓   --------------- Parameter
 ↓  ↓    ↓         ↓  
