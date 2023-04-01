@@ -97,15 +97,31 @@ echo array_sum([0b1111, 0b0101]);  // und auch binär!
 ### array_merge
 ```php
 $arr1 = [1, 'zwei', 3.4];
-$arr2 = [0x66, 0b11001000, 300];
-$arr3 = array_merge($arr1, $arr2);
+Array
+(
+    [0] => 1
+    [1] => zwei
+    [2] => 3.4
+)
 
-$arr1 = [1, 'zwei', 3.4];  Array 
-                           (               
-                               [0] => 1
-                               [1] => zwei
-                               [2] => 3.4
-                           )
+$arr2 = [0x64, 0b11001000, 300];
+Array
+(
+    [0] => 100
+    [1] => 200
+    [2] => 300
+)
+
+$arr3 = array_merge($arr1, $arr2);
+Array
+(
+    [0] => 1
+    [1] => zwei
+    [2] => 3.4
+    [3] => 100
+    [4] => 200
+    [5] => 300
+)
 ```
 ## phpstorm
 > Installation 
