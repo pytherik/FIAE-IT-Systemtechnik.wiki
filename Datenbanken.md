@@ -82,10 +82,10 @@
 
 ## Datensprachen als Schnittstelle 
 
-- Datenabfrage und -manipulation ([DML](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-manipulation-language-dml))) 
+- Datenabfrage und -manipulation ([DML](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-manipulation-language-dml))
 - Verwaltung der Datenbank
-- Definition der Datenstrukturen ([DDL](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-definition-language-ddl))) 
-- Berechtigungssteuerung ([DCL](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-control-language-dcl)))
+- Definition der Datenstrukturen ([DDL](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-definition-language-ddl))
+- Berechtigungssteuerung ([DCL](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/SQL#data-control-language-dcl))
 
 ## Client-Server-Architektur
 
