@@ -375,7 +375,10 @@ vom Schlüsselkandidaten abhängen, sondern nur indirekt.
 
 ### Boyce Codd Normalform Definition
 ```
-Ein Relationstyp ist genau dann in Boyce-Codd Normalform (BCNF), wenn jede Determinante vom Relationstyp ein Kandidatenschlüssel ist. Die Boyce-Codd Normalform ist die höchste Normalform auf der Basis funktioneller Abhängigkeiten. Eine Relation (Tabelle), die sich Boyce-Codd Normalform (BCNF) befindet ist auch gleichzeitig in der dritten Normalform (3NF)
+Ein Relationstyp ist genau dann in Boyce-Codd Normalform (BCNF), wenn jede Determinante  
+vom Relationstyp ein Kandidatenschlüssel ist. Die Boyce-Codd Normalform ist die höchste 
+Normalform auf der Basis funktioneller Abhängigkeiten. Eine Relation (Tabelle), die sich 
+Boyce-Codd Normalform (BCNF) befindet ist auch gleichzeitig in der dritten Normalform (3NF).
 ``` 
 ### Boyce-Codd-Normalform (BCNF) Beispiel
 - Rechnungsbeispiel wird um die Spalte LagerOrt erweitert
@@ -404,6 +407,7 @@ bestimmt werden kann.
 Die Abhängigkeit wird durch eine Aufteilung der Daten in zwei Tabellen gelöst.  
 Aus der Ausgangstabelle entstehen so zwei neue Tabellen, die über einen Primärschlüssel verbunden sind.  
 
+### Neue Tabelle: "Rechnung-Artikel"
 |ReNr   | ArtNr| Anzahl |
 |-------|------|--------|
 |100100 | 1010 | 1      |
@@ -412,6 +416,7 @@ Aus der Ausgangstabelle entstehen so zwei neue Tabellen, die über einen Primär
 |100103 | 1040 | 10     |
 |100104 | 1040 | 6      |
 
+### Neue Tabelle: "Artikel-Lagerort"
 |ArtNr | LagerOrt |
 |------|----------|
 |1010  | 22       |
