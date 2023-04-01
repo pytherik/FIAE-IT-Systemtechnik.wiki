@@ -81,6 +81,74 @@ echo "</pre>";Array
                 [5] => 6
             ) *//
 ```
+## Array Verschachtelung
+> Mehrdimensionale Arrays  
+```php
+$arr1 = [1, 2];
+$arr2 = [3, 4];
+$arr3 = [5, 6];
+$arr4 = [7, 8];
+
+print_r($arr1);
+Array
+(
+    [0] => 1
+    [1] => 2
+)
+
+$arr2D_one = [$arr1, $arr2];
+$arr2D_two = [$arr3, $arr4];
+
+print_r($arr2D_one);
+Array
+(
+    [0] => Array
+        (
+            [0] => 1
+            [1] => 2
+        )
+
+    [1] => Array
+        (
+            [0] => 3
+            [1] => 4
+        )
+)
+
+$arr3D = [$arr2D_one, $arr2D_two];
+
+print_r($arr3D);
+Array
+(
+    [0] => Array
+        (
+            [0] => Array
+                (
+                    [0] => 1
+                    [1] => 2
+                )
+            [1] => Array
+                (
+                    [0] => 3
+                    [1] => 4
+                )
+        )
+
+    [1] => Array
+        (
+            [0] => Array
+                (
+                    [0] => 5
+                    [1] => 6
+                )
+            [1] => Array
+                (
+                    [0] => 7
+                    [1] => 8
+                )
+        )
+)
+```
 ## Array functions
 ### array_sum
 [PHP Manual: array functions](https://www.php.net/manual/en/ref.array.php)
