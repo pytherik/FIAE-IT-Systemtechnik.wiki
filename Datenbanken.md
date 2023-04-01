@@ -274,10 +274,11 @@ Die Dritte Normalform eliminiert auch die meisten Anomalien in einer Datenbank, 
   - beginnt mit dem Sammeln von unstrukturierten und unsortierten Informationen
 
 ### Nullte Normalform Definition
-> Eine Relationstyp (Tabelle) befindet sich in der nullten Normalform, wenn alle Datenelemente  
-> der realen Welt in einer Tabelle zusammengefasst und aufgelistet sind. Die Tabelle ist  
-> in der Nullten Normalform, das heisst unnormalisiert.
-
+```
+Eine Relationstyp (Tabelle) befindet sich in der nullten Normalform, wenn alle Datenelemente  
+der realen Welt in einer Tabelle zusammengefasst und aufgelistet sind. Die Tabelle ist  
+in der Nullten Normalform, das heisst unnormalisiert.
+```
 ### Beispiel unnormalisierte Rechnungsinformation
 
 ![nullte_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229300178-8a2ab87e-dc89-41d6-a198-7d83ad447731.jpg)  
@@ -292,9 +293,10 @@ viele Informationen liegen eindeutig unnormalisiert vor.
 - Informationen sind nun einheitlich und klar strukturiert
 
 ### Erste Normalform Definition
-> Ein Relationstyp (Tabelle) befindet sich in der ersten Normalform (1NF), wenn die Wertebereiche  
-> der Attribute des Relationstypen atomar sind.
-
+```
+Ein Relationstyp (Tabelle) befindet sich in der ersten Normalform (1NF), wenn die Wertebereiche  
+der Attribute des Relationstypen atomar sind.
+```
 Erste Normalform Beispiel
 Während der Anforderungsanalyse in der Datenbankentwicklung ist folgende Rechnungsinformation aufgenommen worden:
 Nach der Anwendung der Ersten Normalform (1NF) sieht das Ergebnis folgendermaßen aus:
@@ -312,10 +314,11 @@ Die erste Normalform (1NF) ist dann erfüllt, wenn die Wertebereiche der Attribu
 > Datenbankapplikation implementieren.
 
 ### Zweite Normalform Definition
-> Ein Relationstyp (Tabelle) befindet sich genau dann in der zweiten Normalform (2NF),  
-> wenn er sich in der ersten Normalform (1NF) befindet und jedes Nichtschlüsselattribut  
-> von jedem Schlüsselkandidaten voll funktional abhängig ist.
-
+```
+Ein Relationstyp (Tabelle) befindet sich genau dann in der zweiten Normalform (2NF),  
+wenn er sich in der ersten Normalform (1NF) befindet und jedes Nichtschlüsselattribut  
+von jedem Schlüsselkandidaten voll funktional abhängig ist.
+```
 ### Zweite Normalform Beispiel
 
 Nach der Anwendung der Zweiten Normalform (2NF) sieht das Ergebnis folgendermaßen aus:
@@ -326,4 +329,32 @@ Nach der Anwendung der Zweiten Normalform (2NF) sieht das Ergebnis folgendermaß
 - Rechnungspositionstabelle wird angelegt  
   - kann viele Rechnungspositionen mit verschiedenen Artikeln beinhalten
 
-Die Spalten, die von einem Schlüsselkandidaten nicht vollständig funktional abhängig sind, werden in einer Untertabelle ausgelagert. Der Teil des Schlüsselkandidaten, von dem eine ausgelagerten Spalte funktional abhängig ist, wird Primärschlüssel der neuen Tabelle. In der zweiten Normalform werden auch die ersten Beziehungen in Datenbanken festgelegt.
+Die Spalten, die von einem Schlüsselkandidaten nicht vollständig funktional abhängig sind,  
+werden in einer Untertabelle ausgelagert. Der Teil des Schlüsselkandidaten, von dem eine  
+ausgelagerten Spalte funktional abhängig ist, wird Primärschlüssel der neuen Tabelle.  
+**In der zweiten Normalform werden auch die ersten Beziehungen in Datenbanken festgelegt.**
+
+## Dritte Normalform (3NF)
+- Ziel einer erfolgreichen Normalisierung in einem relationalen Datenbankmodell.
+- verhindert Anomalien und Redundanzen Datensätzen 
+- bietet genügend Performance für SQL-Abfragen
+- gewährleistet oft perfekte Balance aus Redundanz, Performance und Flexibilität
+
+Sehr gute Datenbankentwickler können mit der Dritten Normalform die perfekte  
+Balance in ihrem Datenmodell herstellen, um neue Probleme aus der realen Welt in ein  
+relationales Datenbankmodell einzupflegen.
+
+Dritte Normalform Definition
+```
+Ein Relationstyp befindet sich genau dann in der dritten Normalform (3NF),  
+wenn er sich in der zweiten Normalform (2NF) befindet und kein Nichtschlüsselattribut  
+transitiv von einem Kandidatenschlüssel abhängt.
+```
+Dritte Normalform Beispiel
+
+Nach der Anwendung der Dritten Normalform (3NF) sieht das Ergebnis folgendermaßen aus:
+![dritte_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229303669-88ae7f63-7436-46bd-8929-c81827b853b1.jpg)
+
+In der Tabelle "Kunde" sind die Attribute "Vorname", "Straße" und "PLZ" abhängig vom Attribut "Name", nicht vom Primärschlüssel "Knr". Außerdem ist das Attribut "Ort" abhängig vom Attribut "PLZ".
+
+Die transitiv abhängigen Spalten werden in eine weitere Untertabelle ausgelagert, da sie nicht direkt vom Schlüsselkandidaten abhängen, sondern nur indirekt.
