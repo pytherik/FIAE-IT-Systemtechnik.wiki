@@ -218,7 +218,7 @@ eins- zwei- drei- vier
               ↓¯¯¯¯¯¯¯¯¯¯¯¯↓¯¯¯¯¯¯¯¯¯¯¯¯↓   
 Funktionsname ↓   Arg      ↓    Arg     ↓    Arg      Rückgabe Datentyp
           ↓   ↓    ↓       ↓     ↓      ↓     ↓       ↓
-function foo(int $var1, string $var2, array $arr1): array
+function foo(int $var1, string $var2, array $arr1): array   // void für *keinen* Rückgabewert
 
 {                                        
                                          //
@@ -226,8 +226,8 @@ function foo(int $var1, string $var2, array $arr1): array
                                          //
 }                                        
 Funktionsaufruf
-↓   --------------- Parameter
-↓  ↓    ↓         ↓  
+↓   Parameter   Parameter
+↓   ↓   ↓        ↓  
 foo(1, 'zwei', ['drei', 4]);
 ```
 
