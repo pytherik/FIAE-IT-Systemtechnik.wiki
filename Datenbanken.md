@@ -344,17 +344,49 @@ Sehr gute Datenbankentwickler können mit der Dritten Normalform die perfekte
 Balance in ihrem Datenmodell herstellen, um neue Probleme aus der realen Welt in ein  
 relationales Datenbankmodell einzupflegen.
 
-Dritte Normalform Definition
+### Dritte Normalform Definition
 ```
 Ein Relationstyp befindet sich genau dann in der dritten Normalform (3NF),  
 wenn er sich in der zweiten Normalform (2NF) befindet und kein Nichtschlüsselattribut  
 transitiv von einem Kandidatenschlüssel abhängt.
 ```
-Dritte Normalform Beispiel
+### Dritte Normalform Beispiel
 
 Nach der Anwendung der Dritten Normalform (3NF) sieht das Ergebnis folgendermaßen aus:
 ![dritte_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229303669-88ae7f63-7436-46bd-8929-c81827b853b1.jpg)
 
-In der Tabelle "Kunde" sind die Attribute "Vorname", "Straße" und "PLZ" abhängig vom Attribut "Name", nicht vom Primärschlüssel "Knr". Außerdem ist das Attribut "Ort" abhängig vom Attribut "PLZ".
+In der Tabelle "Kunde" sind die Attribute "Vorname", "Straße" und "PLZ" abhängig vom Attribut "Name",  
+nicht vom Primärschlüssel "Knr". Außerdem ist das Attribut "Ort" abhängig vom Attribut "PLZ".
 
-Die transitiv abhängigen Spalten werden in eine weitere Untertabelle ausgelagert, da sie nicht direkt vom Schlüsselkandidaten abhängen, sondern nur indirekt.
+Die transitiv abhängigen Spalten werden in eine weitere Untertabelle ausgelagert, da sie nicht direkt  
+vom Schlüsselkandidaten abhängen, sondern nur indirekt.
+
+## Boyce Codd Normalform (BCNF)
+
+- Weiterentwicklung der Dritten Normalform (3NF). 
+- funktionale Abhängigkeit eines Teils eines Schlüsselkandidaten  
+  von einem Teil eines anderen Schlüsselkandidaten
+- Attribut(-kombination) welche(s) einen Datensatz eindeutig identifiziert
+  - bildet den Primärschlüssel 
+- mehrere Schlüsselkandidaten sind vorhanden und überlappen sich teilweise 
+- automatisch in der BCNF wenn:
+  - nur ein Kandidatenschlüssel vorhanden ist
+  - es liegt keine Überlappung bei mehreren Kandidatenschlüsseln vor
+
+### Boyce Codd Normalform Definition
+```
+Ein Relationstyp ist genau dann in Boyce-Codd Normalform (BCNF), wenn jede Determinante vom Relationstyp ein Kandidatenschlüssel ist. Die Boyce-Codd Normalform ist die höchste Normalform auf der Basis funktioneller Abhängigkeiten. Eine Relation (Tabelle), die sich Boyce-Codd Normalform (BCNF) befindet ist auch gleichzeitig in der dritten Normalform (3NF)
+``` 
+### Boyce-Codd-Normalform (BCNF) Beispiel
+- Rechnungsbeispiel wird um die Spalte LagerOrt erweitert
+- LagerOrt gibt an wo der Artikel im Lager abgelegt wurde
+
+
+|ReNr   | ArtNr | LagerOrt | Anzahl|
+|-------|-------|----------|-------|
+|100100 | 1010  | 22       | 1     |
+|100100 | 1020  | 15       | 2     | 
+|100100 | 1030  | 9        | 5     |
+|100103 | 1040  | 13       | 10    |
+|100104 | 1040  | 13       | 6     |
+
