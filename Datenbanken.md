@@ -179,3 +179,107 @@ also welche Daten bereitgestellt werden sollen.
 
 ## Normalisierung
 [Link OneNote](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FGrundlagen%20Datenbanken%2FTagesinhalte.one%7C85776586-2b9c-47f6-af05-f33b98c3bd27%2FNormalisierung%7Ce6ca6715-61ab-4176-9114-29c0fe6eb074%2F%29&wdorigin=NavigationUrl)
+
+### Normalisierung eines relationalen Datenbankmodells
+[Quelle Datenbanken verstehen](https://www.datenbanken-verstehen.de/datenmodellierung/normalisierung/)
+
+- Normalisierungsregeln und deren Normalformen
+  - Aufteilung von Attributen in mehrere Relationen (Tabellen) 
+- keine vermeidbaren Redundanzen mehr enthalten
+- Anomalien entfernen
+- es gibt 5 Normalformen
+  - 5. Normalform meist im wissenschaftlichen Bereich verwendet
+- Dritte Normalform oft ausreichend
+  - Redundanz, Performance und Flexibilität
+
+Redundanzfrei bedeutet, dass Daten entfernt werden können, ohne dass es zu Informationsverlusten kommt.
+
+### Ziele der Datenbank-Normalisierung
+- Beseitigung von Redundanzen
+- Vermeidung von Anomalien 
+  - funktionelle und transitive Abhängigkeiten
+- klar strukturiertes Datenbankmodell
+
+## Redundanzen in Datenbanken
+
+- Zeichen für schlechtes Datenbankdesign
+- doppelte Informationen in einer Datenbank bzw. Datenbank-Tabelle
+
+> Man spricht von einer redundanzfreien Datenbank, wenn alle doppelten  
+> Informationen entfernt werden können, ohne dass ein Informationsverlust stattfindet.
+
+### Denormalisierung von Datenbanken
+
+Wenn es um die Performance in einer Datenbank geht lässt man in besonderen Fällen  
+und Bereichen Redundanzen zu 
+- Kontrollierte Redundanz
+  - Data Warehouse  
+  - Business-Intelligence Bereich  
+
+## Anomalien
+
+> Treten bei einer nicht existierenden oder fehlerhaften Normalisierung auf.
+
+### Drei Arten von Datenbank-Anomalien
+- Einfüge(Insert)-Anomalie
+- Änderungs(Update)-Anomalie
+- Lösch(Delete)-Anomalie
+
+Die Dritte Normalform eliminiert auch die meisten Anomalien in einer Datenbank, aber nicht alle.
+
+### Einfüge(Insert)-Anomalien
+- fehlerhaftes (inkorrektes) Datenbankdesign
+- Daten werden nicht in die Datenbank übernommen
+  - Primärschlüssel ohne Wert
+  - unvollständigen Eingabe von Daten 
+- dies führt zu Inkonsistenzen
+
+### Änderungs(Update)-Anomalie
+
+> Gleiche Attribute eines Datensatzes in einer Transaktion werden nicht automatisch geändert.  
+> So entsteht eine Inkonsistenz der Daten.
+
+### Lösch(Delete)-Anomalie
+
+> Indirektes, paralleles mitlöschen zusammenhängender Informationen 
+> aufgrund fehlerhaften Datenbankdesigns.
+
+## Normalisierung und Abhängigkeiten
+
+- funktionale Abhängigkeit
+- voll funktionale Abhängigkeit
+- transitive Abhängigkeit 
+
+### Funktionale Abhängigkeit
+
+> Eine Funktionale Abhängigkeit zwischen Attribut Y und Attribut X liegt dann vor, wenn es zu jedem X genau ein Y gibt.
+
+### Voll funktionale Abhängigkeit
+
+> Eine vollständig funktionale Abhängigkeit liegt dann vor, wenn dass Nicht-Schlüsselattribut  
+> nicht nur von einem Teil der Attribute eines zusammengesetzten Schlüsselkandidaten funktional abhängig ist,  
+> sondern von allen Teilen eines Relationstyps. Die vollständig funktionale Abhängigkeit  
+> wird mit der 2. Normalform (2NF) erreicht.
+
+### Transitive Abhängigkeit
+
+> Eine transitive Abhängigkeit liegt dann vor, wenn Y von X funktional abhängig und Z von Y,  
+> so ist Z von X funktional abhängig. Diese Abhängigkeit ist transitiv. Die transitive Abhängigkeit  
+> wird mit der 3. Normalform (3NF) erreicht.
+
+## Nullte Normalform
+
+- alle Informationen einer Tabelle vorhanden sind unnormalisiert
+- liegt in vielen Fällen während der Anforderungsanalyse einer Datenbank vor
+  - beginnt mit dem Sammeln von unstrukturierten und unsortierten Informationen
+
+### Nullte Normalform Definition
+> Eine Relationstyp (Tabelle) befindet sich in der nullten Normalform, wenn alle Datenelemente  
+> der realen Welt in einer Tabelle zusammengefasst und aufgelistet sind. Die Tabelle ist  
+> in der Nullten Normalform, das heisst unnormalisiert.
+
+### Beispiel unnormalisierte Rechnungsinformation
+
+![nullte_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229300178-8a2ab87e-dc89-41d6-a198-7d83ad447731.jpg)
+
+viele Informationen liegen eindeutig unnormalisiert vor.
