@@ -412,3 +412,12 @@ Aus der Ausgangstabelle entstehen so zwei neue Tabellen, die über einen Primär
 |100103 | 1040 | 10     |
 |100104 | 1040 | 6      |
 
+|ArtNr | LagerOrt |
+|------|----------|
+|1010  | 22       |
+|1020  | 15       |
+|1030  | 9        |
+|1040  | 13       |
+|1050  | 5        |
+
+
