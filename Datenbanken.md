@@ -282,3 +282,22 @@ Die Dritte Normalform eliminiert auch die meisten Anomalien in einer Datenbank, 
 
 ![nullte_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229300178-8a2ab87e-dc89-41d6-a198-7d83ad447731.jpg)  
 viele Informationen liegen eindeutig unnormalisiert vor.
+
+## Erste Normalform (1NF)
+
+> Die Erste Normalform (1NF) ist dann gegeben, wenn alle Informationen in einer Tabelle atomar vorliegen.
+
+- jede Information innerhalb einer Tabelle hat eine eigene Tabellenspalte
+- zusammenhängende Informationen, dürfen nicht in einer Tabellenspalte vorliegen
+- Informationen sind nun einheitlich und klar strukturiert
+
+### Erste Normalform Definition
+> Ein Relationstyp (Tabelle) befindet sich in der ersten Normalform (1NF), wenn die Wertebereiche  
+> der Attribute des Relationstypen atomar sind.
+
+Erste Normalform Beispiel
+Während der Anforderungsanalyse in der Datenbankentwicklung ist folgende Rechnungsinformation aufgenommen worden:
+Nach der Anwendung der Ersten Normalform (1NF) sieht das Ergebnis folgendermaßen aus:
+
+![erste_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229301919-f04fe735-dfa4-461c-ab2a-3adb7ec9ccca.jpg)  
+Die erste Normalform (1NF) ist dann erfüllt, wenn die Wertebereiche der Attribute des Relationstypen atomar vorliegen.
