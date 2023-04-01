@@ -178,3 +178,4 @@ In der Transformation wird hinterlegt in welchem Zusammenhang externe und konzep
 also welche Daten bereitgestellt werden sollen.
 
 ## Normalisierung
+[Link OneNote](https://bbqberlin.sharepoint.com/sites/B-WI138-U-FI_220801/_layouts/15/Doc.aspx?sourcedoc={4ea69f1f-b104-4732-9f68-6690fdf15ef2}&action=view&wd=target%28_Inhaltsbibliothek%2FGrundlagen%20Datenbanken%2FTagesinhalte.one%7C85776586-2b9c-47f6-af05-f33b98c3bd27%2FNormalisierung%7Ce6ca6715-61ab-4176-9114-29c0fe6eb074%2F%29&wdorigin=NavigationUrl)
