@@ -112,7 +112,7 @@ Array
     [4] => 200
     [5] => 300
 )
-
+```
 ### explode
 ```php
 $arr = explode(',', "eins, zwei, drei, vier");
