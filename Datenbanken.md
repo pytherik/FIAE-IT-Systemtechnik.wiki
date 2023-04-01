@@ -4,7 +4,7 @@
 ## [Datenbankmanagementsystem](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datenbanken#datenbankmanagementsystem-1)
 ## [Client-Server-Architektur](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datenbanken#client-server-architektur-1)
 ## [3-Schichten-Architektur](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Datenbanken#3-schichten-architektur-1)
-
+## [Normalisierung]()
 # Datenbanksystem
 
 ![datenbanksystem](https://user-images.githubusercontent.com/62411607/227759113-1e000810-cfd5-42ed-9762-20006c51e668.jpeg)
@@ -176,3 +176,5 @@ Auf Basis dieses Modells werden den externen Schemata bzw. Anwendersichten Über
 
 In der Transformation wird hinterlegt in welchem Zusammenhang externe und konzeptionelle Sicht stehen,  
 also welche Daten bereitgestellt werden sollen.
+
+## Normalisierung
