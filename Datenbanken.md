@@ -301,3 +301,29 @@ Nach der Anwendung der Ersten Normalform (1NF) sieht das Ergebnis folgendermaße
 
 ![erste_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229301919-f04fe735-dfa4-461c-ab2a-3adb7ec9ccca.jpg)  
 Die erste Normalform (1NF) ist dann erfüllt, wenn die Wertebereiche der Attribute des Relationstypen atomar vorliegen.
+
+## Zweite Normalform (2NF)
+- prüft auf voll funktionale oder nur funktionale Abhängigkeit von Werten zu einer Teilmenge
+- wird meist schon indirekt bei der Erstellung eines ER-Diagramms erreicht 
+  - logische Aufspaltung komplexer Sachverhalte aus Geschäftsprozessen in Relationen (Tabellen)
+
+> Gute Datenbankentwickler brauchen für die Zweite Normalform kein Modell auf dem Papier,  
+> sondern können Geschäftsprozesse direkt mit dem Kunden besprechen und zeitnah in einer  
+> Datenbankapplikation implementieren.
+
+### Zweite Normalform Definition
+> Ein Relationstyp (Tabelle) befindet sich genau dann in der zweiten Normalform (2NF),  
+> wenn er sich in der ersten Normalform (1NF) befindet und jedes Nichtschlüsselattribut  
+> von jedem Schlüsselkandidaten voll funktional abhängig ist.
+
+### Zweite Normalform Beispiel
+
+Nach der Anwendung der Zweiten Normalform (2NF) sieht das Ergebnis folgendermaßen aus:
+![zweite_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229302484-2a1f937c-65f3-424a-a91f-dde26e446432.jpg)
+
+- Zuordnung Knr. -> Kunde als Primärschlüssel der neuen Tabelle Kunde  
+- Gleiches mit den Artikeln 
+- Rechnungspositionstabelle wird angelegt  
+  - kann viele Rechnungspositionen mit verschiedenen Artikeln beinhalten
+
+Die Spalten, die von einem Schlüsselkandidaten nicht vollständig funktional abhängig sind, werden in einer Untertabelle ausgelagert. Der Teil des Schlüsselkandidaten, von dem eine ausgelagerten Spalte funktional abhängig ist, wird Primärschlüssel der neuen Tabelle. In der zweiten Normalform werden auch die ersten Beziehungen in Datenbanken festgelegt.
