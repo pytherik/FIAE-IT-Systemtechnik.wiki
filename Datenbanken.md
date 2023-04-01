@@ -325,8 +325,8 @@ Nach der Anwendung der Zweiten Normalform (2NF) sieht das Ergebnis folgendermaß
 ![zweite_normalform_beispiel](https://user-images.githubusercontent.com/62411607/229302484-2a1f937c-65f3-424a-a91f-dde26e446432.jpg)
 
 - Zuordnung Knr. -> Kunde als Primärschlüssel der neuen Tabelle Kunde  
-- Gleiches mit den Artikeln 
-- Rechnungspositionstabelle wird angelegt  
+- ArtNr -> Artikel (Primärschlüssel Artikel) 
+- Tabelle Rechnung wird angelegt  
   - kann viele Rechnungspositionen mit verschiedenen Artikeln beinhalten
 
 Die Spalten, die von einem Schlüsselkandidaten nicht vollständig funktional abhängig sind,  
