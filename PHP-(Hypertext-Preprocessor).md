@@ -82,18 +82,31 @@ echo "</pre>";Array
             ) *//
 ```
 ## Array functions
-
+### array_sum
 [PHP Manual: array functions](https://www.php.net/manual/en/ref.array.php)
 ```php
-echo array_sum([1,2.3,'hallo',6]);
-9.3                                // Strigs haben den Wert 0
+echo array_sum([1,2.3,'hallo',6]); // Strigs haben den Wert 0
+9.3                                
 echo array_sum(['eins', 'plus', 'eins']);
 0
-echo array_sum([0x10, 0x30]);
-64                                 // funktioniert mit Hexadezimalzahlen
-echo array_sum([0b1111, 0b0101]);
-20                                 // und auch binär!
+echo array_sum([0x10, 0x30]);      // funktioniert mit Hexadezimalzahlen
+64                                 
+echo array_sum([0b1111, 0b0101]);  // und auch binär!
+20                                 
 ```
+### array_merge
+```php
+$arr1 = [1, 'zwei', 3.4];
+$arr2 = [0x66, 0b11001000, 300];
+$arr3 = array_merge($arr1, $arr2);
+```
+|Arrays|Ausgabe mit `print_r`|
+|$arr1 = [1, 'zwei', 3.4];|Array              |
+|                         |   (               |
+|                         |      [0] => 1     |
+|                         |      [1] => zwei  |
+|                         |      [2] => 3.4   |
+|                         |    )              |
 ## phpstorm
 > Installation 
 Für live server in debian linux 
