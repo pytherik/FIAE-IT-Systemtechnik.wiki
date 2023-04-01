@@ -112,7 +112,33 @@ Array
     [4] => 200
     [5] => 300
 )
+
+### explode
+```php
+$arr = explode(',', "eins, zwei, drei, vier");
+
+print_r($arr);
+
+Array
+(
+    [0] => eins
+    [1] =>  zwei
+    [2] =>  drei
+    [3] =>  vier
+)
 ```
+### implode
+```php
+$str = implode('-',$arr);
+
+print_r($str);
+
+eins- zwei- drei- vier
+```
+
+
+
+
 ## phpstorm
 > Installation 
 Für live server in debian linux 
