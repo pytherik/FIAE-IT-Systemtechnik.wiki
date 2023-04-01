@@ -2,6 +2,7 @@
 
 - ## [Variablen](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#variablen)
 - ## [Arrays](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#arrays)
+- ## [Funktionen]()
 - ## [phpstorm](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#phpstorm)
   - [Shortcuts](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/PHP-(Hypertext-Preprocessor)#keyboard-shortcuts)
 
@@ -27,7 +28,11 @@ $a = &$b; // $a referenziert $b, zeigt auf denselben Speicherplatz
 $a = $b;   // $a bekommt den Wert von $b an neuem Speicherplatz
            // das heißt: ändert sich $a, dann bleibt $b wie sie ist
 ```
-
+- Variablen mit nur einem Wert sind 'Primitive Variablen (primitives)'  
+  - ein Datentyp, der im Kontext automatisch gecastet werden kann
+- Arrays und Objekte haben meist mehrere Werte, die verschidenene Datentypen  
+  haben können
+- das Zuweisen von Speicherplatz heisst Allokation (allocation)
 ## Arrays
 ### Erstellen eines numerischen Arrays
 > Numerische Arrays sind indiziert, das heißt auf die in ihnen gespeicherten Werte  
@@ -151,7 +156,7 @@ Array
 ```
 ## Arrays erstellen und Zugriff auf Werte
 ### Beispielcode
-- [1-dimensionale Arrays](https://github.com/pytherik/FIAE-IT-Systemtechnik/blob/main/bbq-arbeit/array_loop/for_i_fill_array.php)
+- [Arrays füllen und lesen](https://github.com/pytherik/FIAE-IT-Systemtechnik/blob/main/bbq-arbeit/array_loop/Zahlenreihen_forI_array.php)
 ## Array functions
 ### array_sum
 [PHP Manual: array functions](https://www.php.net/manual/en/ref.array.php)
@@ -206,7 +211,21 @@ print_r($str);
 
 eins- zwei- drei- vier
 ```
+## Funktionen
+### Funktionsaufbau
+```php
+                Datentypen der Argumente
+              |¯¯¯arg¯¯¯¯¯¯|¯¯¯¯arg¯¯¯¯¯|    arg
+Funktionsname      |       |     |      |     |  Rückgabe Datentyp
+          v   |    v       |     v      |     v       v
+function foo(int $var1, string $var2, array $arr1): array
 
+{
+
+  return $array = [$var1, $var2, $arr1];
+
+}
+```
 
 
 
