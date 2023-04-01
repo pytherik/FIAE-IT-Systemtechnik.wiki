@@ -230,7 +230,14 @@ Funktionsaufruf
 ↓   ↓   ↓        ↓  
 foo(1, 'zwei', ['drei', 4]);
 ```
-
+- Funktionsaufruf über Funktionsname
+  - Übergabe von Parametern
+- Funktion nimmt Parameter als Argumente entgegen
+- Code im Funktionsrumpf braucht nicht zwingend Argumente
+- Funktionen müssen keinen Rückgabewert haben (void)
+- Argumente haben ihren Geltungsbereich nur innerhalb der Funktion
+  - es sei denn, sie werden per Referenz übergeben (```php foo(&$args)```)
+  - dann 
 
 
 ## phpstorm
