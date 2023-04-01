@@ -99,15 +99,14 @@ echo array_sum([0b1111, 0b0101]);  // und auch binär!
 $arr1 = [1, 'zwei', 3.4];
 $arr2 = [0x66, 0b11001000, 300];
 $arr3 = array_merge($arr1, $arr2);
+
+$arr1 = [1, 'zwei', 3.4];  Array 
+                           (               
+                               [0] => 1
+                               [1] => zwei
+                               [2] => 3.4
+                           )
 ```
-|Arrays                   |`print_r` gibt aus |
-|-------------------------|-------------------|
-|$arr1 = [1, 'zwei', 3.4];|Array              |
-|                         |   (               |
-|                         |      [0] => 1     |
-|                         |      [1] => zwei  |
-|                         |      [2] => 3.4   |
-|                         |    )              |
 ## phpstorm
 > Installation 
 Für live server in debian linux 
