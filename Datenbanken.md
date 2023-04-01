@@ -390,3 +390,25 @@ Ein Relationstyp ist genau dann in Boyce-Codd Normalform (BCNF), wenn jede Deter
 |100103 | 1040  | 13       | 10    |
 |100104 | 1040  | 13       | 6     |
 
+Die zusammengesetzten Schlüsselkandidaten sind ReNr-ArtNr und ReNr-LagerOrt.
+
+Zwischen *ArtNr* und *LagerOrt* besteht eine funktionale Abhängigkeit, die nichts  
+mit der Rechnungsnummer zu tun hat, daher ist die Relation zwar in der 3. NF,  
+aber nicht in der Boyce-Codd-Normalform.  
+  
+Das Attribut *ArtNr* ist hier die Determinante für den Lagerort, aber das Attribut *LagerOrt*  
+ist nur ein Teil eines Schlüsselkandidaten und somit funktional abhängig zum Attribut *ArtNr*.  
+Das gleiche gilt für die umgekehrte Richtung, da auch über den Lagerort die Artikelnummer  
+bestimmt werden kann.  
+
+Die Abhängigkeit wird durch eine Aufteilung der Daten in zwei Tabellen gelöst.  
+Aus der Ausgangstabelle entstehen so zwei neue Tabellen, die über einen Primärschlüssel verbunden sind.  
+
+|ReNr   | ArtNr| Anzahl |
+|-------|------|--------|
+|100100 | 1010 | 1      |
+|100100 | 1020 | 2      |
+|100100 | 1030 | 5      |
+|100103 | 1040 | 10     |
+|100104 | 1040 | 6      |
+
