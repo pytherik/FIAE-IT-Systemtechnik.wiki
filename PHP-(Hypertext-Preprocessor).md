@@ -100,9 +100,9 @@ $arr1 = [1, 'zwei', 3.4];
 $arr2 = [0x66, 0b11001000, 300];
 $arr3 = array_merge($arr1, $arr2);
 ```
-|Arrays|Ausgabe mit `print_r`|
-|$arr1 = [1, 'zwei', 3.4];|Array              |
+|Arrays                   |`print_r` gibt aus |
 |-------------------------|-------------------|
+|$arr1 = [1, 'zwei', 3.4];|Array              |
 |                         |   (               |
 |                         |      [0] => 1     |
 |                         |      [1] => zwei  |
