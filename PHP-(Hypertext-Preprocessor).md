@@ -236,7 +236,7 @@ foo(1, 'zwei', ['drei', 4]);
 - Code im Funktionsrumpf braucht nicht zwingend Argumente
 - Funktionen müssen keinen Rückgabewert haben (void)
 - Argumente haben ihren Geltungsbereich nur innerhalb der Funktion
-  - es sei denn, sie werden per Referenz übergeben (&$arg)
+  - es sei denn, sie werden per Referenz übergeben ([Beispielcode](https://github.com/pytherik/FIAE-IT-Systemtechnik/blob/main/bbq-arbeit/random/dot2Comma3d%26reference.php))
   - dann ändert sich der Wert der Argumente auch außerhalb der Funktion 
 - Anzahl der Argumente kann auch beliebig sein ([Beispielcode](https://github.com/pytherik/FIAE-IT-Systemtechnik/blob/main/bbq-arbeit/functions/func_get_args.php))
 
