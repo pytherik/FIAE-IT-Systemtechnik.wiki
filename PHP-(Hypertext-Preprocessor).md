@@ -149,6 +149,9 @@ Array
         )
 )
 ```
+## Arrays erstellen und Zugriff auf Werte
+### Beispielcode
+
 ## Array functions
 ### array_sum
 [PHP Manual: array functions](https://www.php.net/manual/en/ref.array.php)
