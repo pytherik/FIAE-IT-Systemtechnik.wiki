@@ -151,7 +151,7 @@ Array
 ```
 ## Arrays erstellen und Zugriff auf Werte
 ### Beispielcode
-
+- [1-dimensionale Arrays](https://github.com/pytherik/FIAE-IT-Systemtechnik/blob/main/bbq-arbeit/array_loop/for_i_fill_array.php)
 ## Array functions
 ### array_sum
 [PHP Manual: array functions](https://www.php.net/manual/en/ref.array.php)
