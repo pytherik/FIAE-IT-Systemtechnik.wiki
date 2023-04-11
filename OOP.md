@@ -1,6 +1,6 @@
 # OOP
 
 - ## Classes
-- ## UML Klassendiagramm
 - ## Inheritance
+- ## UML Klassendiagramm
 - ## Abstract Class
