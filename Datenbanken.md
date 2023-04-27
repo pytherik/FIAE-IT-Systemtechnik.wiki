@@ -425,4 +425,15 @@ Aus der Ausgangstabelle entstehen so zwei neue Tabellen, die über einen Primär
 |1040  | 13       |
 |1050  | 5        |
 
+## Boyce-Codd erstellen Vorgehensweise
 
+> Voraussetzung: Daten liegen in Tabellenform vor
+
+1. in 1. Normalform überführen
+2. potentielle Redundanzen finden
+3. suche Spalten die zu "redundanter Spalte gehören
+4. daraus (2+3 erstelle ich neue Tabelle mit PK
+5. Verhältnis der beiden Tabellen: 1 : n oder m : n
+6. erstellen
+  - Foreign Key Spalte
+  - Zuordnungstabelle erstellen
