@@ -434,6 +434,5 @@ Aus der Ausgangstabelle entstehen so zwei neue Tabellen, die über einen Primär
 3. suche Spalten die zu "redundanter Spalte gehören
 4. daraus (2+3 erstelle ich neue Tabelle mit PK
 5. Verhältnis der beiden Tabellen: 1 : n oder m : n
-6. erstellen
-  - Foreign Key Spalte
-  - Zuordnungstabelle erstellen
+  5a. Foreign Key Spalte
+  5b. Zuordnungstabelle erstellen
