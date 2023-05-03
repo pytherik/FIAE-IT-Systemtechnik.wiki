@@ -75,7 +75,7 @@ Daher hat eine Transaktion nur zwei Ergebnisse: Erfolg oder Misserfolg.
 Um die Ausführung einer Transaktion zu steuern werden folgende Kommandos verwendet:  
 
 ### TCL Kommandos
-- BEGIN
+- BEGIN oder START TRANSACTION
 - COMMIT
 - ROLLBACK
 - SAVEPOINT
