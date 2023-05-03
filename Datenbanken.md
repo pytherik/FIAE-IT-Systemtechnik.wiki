@@ -425,6 +425,8 @@ Aus der Ausgangstabelle entstehen so zwei neue Tabellen, die über einen Primär
 |1040  | 13       |
 |1050  | 5        |
 
+# Schulnotizen
+
 ## Boyce-Codd erstellen Vorgehensweise
 
 > Voraussetzung: Daten liegen in Tabellenform vor
@@ -436,3 +438,40 @@ Aus der Ausgangstabelle entstehen so zwei neue Tabellen, die über einen Primär
 5. Verhältnis der beiden Tabellen: 1 : n oder m : n
   - Foreign Key Spalte
   - Zuordnungstabelle erstellen
+
+## Speicherverbrauch
+> in db intern
+
+- VARCHAR (1024)
+  - a) Info: Länge
+  - b) Eintrag selbst
+- CHAR (1024) 
+  - b) Eintrag selbst, kürzere Einträge werden mit Nullen aufgefüllt
+
+## Index
+- wird nur auf Spalten erstellt , wo er auch sicher benötigt wird
+- beschleunigt Suchen
+- eingaben werden langsamer
+
+```
+id  name index auf name idx        Suche nach Anton
+1   Zoran               1    8
+2   Beate               2    2
+3   Karl                3    4
+4   Elke                4    5
+5   Franka              5    6
+6   Paula               6    3
+7   Mark                7   10
+8   Anton               8    7
+9   Fritz               9    6
+10  Klaudi              10   1
+
+## Reihenfolge bei SQL Abfragen
+
+SELECT          Sehr
+FROM            feiner
+WHERE           Whisky
+GROUP BY        geh
+HAVING          hol!
+ORDER BY        Oder
+LIMIT           lass...
