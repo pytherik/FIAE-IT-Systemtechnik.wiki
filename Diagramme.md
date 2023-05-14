@@ -64,6 +64,7 @@
 [Quelle HS Offenburg](https://mi-learning.mi.hs-offenburg.de/SWE/UML/useCase/fakten/index.html)
 
 ## Klassendiagramm
+[Link zum Wikipedia Artikel](https://de.wikipedia.org/wiki/Klassendiagramm)
 ![Screenshot_20230514_100831](https://github.com/pytherik/FIAE-IT-Systemtechnik/assets/62411607/f76bea32-38e7-4832-ba31-0bf8263cf1a7)
 
 # EPK (Ereignisgesteuerte Prozesskette)
