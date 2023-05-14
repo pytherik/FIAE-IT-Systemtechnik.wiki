@@ -3,6 +3,7 @@
 - ## [UML Unified Modeling Language](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Diagramme#unified-modeling-language-uml)
   - ### [Use-Case-Diagramm](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Diagramme#use-case-diagramm-anwendungsfall-diagramm)
   - ### [Sequenzdiagramm](https://mi-learning.mi.hs-offenburg.de/SWE/UML/sequenzDiagramm/fakten/index.html)
+  - ### [Klassendiagramm]
 - ## [EPK Ereignisgesteuerte Prozesskette](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Diagramme#epk-ereignisgesteuerte-prozesskette-1)
 - ## [PAP Programmablaufplan](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Diagramme#pap-programmablaufplan-1)
 - ## [ER Entity Relations Model](https://github.com/pytherik/FIAE-IT-Systemtechnik/wiki/Diagramme#er-diagramm-entity-relations)
@@ -61,6 +62,9 @@
 > Dabei erfolgt die Einigung mit dem Auftraggeber auf einen präzisen Leistungsumfang.
 
 [Quelle HS Offenburg](https://mi-learning.mi.hs-offenburg.de/SWE/UML/useCase/fakten/index.html)
+
+## Klassendiagramm
+![Screenshot_20230514_100831](https://github.com/pytherik/FIAE-IT-Systemtechnik/assets/62411607/f76bea32-38e7-4832-ba31-0bf8263cf1a7)
 
 # EPK (Ereignisgesteuerte Prozesskette)
 Event Driven Process Chain   
